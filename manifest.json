@@ -5,12 +5,7 @@
     "ABB Migration": "16",
     "DvHistExport": "8",
     "SuperOPCWatchIt": "10",
-    "DifFHX": "15",
-    "FHXport": "37",
-    "FHXEdit": "23",
-    "EMTools": "13",
-    "FHXMerge": "11",
-    "FMTTools": "10",
+    "DVFHX": "1",
     "TuningAid": "10",
     "DvTwin": "29",
     "DVEmu": "15",
@@ -66,10 +61,19 @@
   "retired_tools": [
     "CEMatrix",
     "CornerCode",
+    "DifFHX",
     "DvStation",
+    "EMTools",
+    "FHXEdit",
+    "FHXMerge",
     "FHXVerify",
+    "FHXport",
+    "FMTExport",
+    "FMTMaker",
+    "FMTTools",
     "FTViewTools",
     "LiveTools",
+    "ModExport",
     "ODFDiff",
     "OperateTools",
     "PunchList",
@@ -1034,6 +1038,14 @@
       "enc": "cbpk1",
       "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/AlcHMIst.v8.zip.cbpk",
       "notes": "## v8\n\n- **In-depth review (DeltaV Live, Check tab).** Finds the faults a site reviewer raises on the graphics and suggests a fix for each: pipes past the pipe they join or drawn over a device, shapes that should just touch, texts cut, crossed or off the display, items off the middle or off their column, boxes that overlap or do not show, GEM frames over texts, displays that differ from their sisters, settings left blank.\n  - Each finding is drawn large, as it is and with the fix, with other ways to fix it where there are any.\n  - Fixes are applied one kind at a time. The preview makes them on copies and reviews those displays again, so it says what is gone, what is still found and what is new before anything is written.\n  - Only a working copy is written, with the files as they were kept in a backup beside them.\n  - A fault inside a library GEM class is listed once, for the class's owner. Library classes are never changed.\n  - A finding, or a whole rule, can be marked not a fault (with a reason). It is not raised again for that export.\n  - **Review with\u2026 the Operate pictures:** something off the wall or pipe Operate has it on, out of its box, in another order, or words that are not there.\n  - **Review with\u2026 the site's issues:** an Excel workbook of notes. Each note is listed with the findings that may be it, and a note with none is named, to be looked at by hand. After a fix, a note says its findings are no longer found.\n  - **Site preferences:** learned from displays the site corrected, accepted one by one, then looked for on every other display with a fix. They can be saved and opened as a file.\n  - The findings (and where each site note stands) can be saved as an Excel workbook.\n- **Compare with Operate (DeltaV Live, Check tab).** The review of the converted files against the Operate pictures, moved here from TestPilot: positions, styling, conditions and what each click does, with the pictures side by side and the Word protocol.\n\n## v7\n\n- **The support objects design document says what each object does.** A faceplate, detail or support display is written the way the CLASS design documents write theirs: a Navigation table, then Indication and Operation Access rows grouped under the library and GEM that provide them (\"Numeric indication of ... to the number of decimal places specified in ...\", \"Visible when ...\", \"Accessible when ...\"). The old form, which listed how each object was configured, is still there: **Wording** on the Design spec page, or `--wording configuration`.\n- **A display made from a library display lists only what differs.** The section names the library display it is based on and the document that describes it, then gives what was added, what reads another parameter (\"reads SCALING in place of AI1/OUT_SCALE\"), and what the base has that this one does not. A display with no library base is written in full and called custom.\n- **Every GEM is named with its library** (CLASS, Library, or the site's own), and a new References section lists each base document cited. The document name pattern (default `DML-VAL-{family}-DES`) and single exceptions are set on the page.\n- **Scope is chosen on the page.** Folders to leave out (their GEMs and the displays only they open go with them) and objects to treat as custom, by name or pattern.\n- **Pictures show more.** Each tab of a tabbed faceplate gets its own picture, a display's conditional objects are drawn visible in a second picture, and pictures made with live values can be kept from one build to the next.\n- **A quality report is written beside the document.** It reads the Word file back and lists any code left in a sentence, any condition that could not be put into words, and any display with no base document.\n- **Review comments are answered in their own document.** Give the comments as a ledger file and a responses document is written: each comment, the answer, and the section that addresses it. A check that no longer holds is listed.\n- **A folder of zipped exports"
+    },
+    "DVFHX": {
+      "kind": "zip",
+      "file": "DVFHX.zip",
+      "sha256": "53850880b2009a45a2cee2dc32386dba10d9ae7887d0f512306b197ac5927343",
+      "enc": "cbpk1",
+      "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/DVFHX.v1.zip.cbpk",
+      "notes": "## v1\n\n- **Every FHX job in one window.** DVFHX replaces DifFHX, FHXEdit, FHXMerge, FHXport, FMTTools and EMTools. Each is a page down the left, and every page works on the same files.\n- **Add files along the top, Remove them when you are done.** Removing a file never touches the file itself. Drop files on the window to add them.\n- **One undo for the whole window.** An edit on the Edit page, a grid change, new EM parameters or a Verify fix is each one step of Undo, whichever page made it. Nothing is written to a file until Save or Save as; Save keeps a dated backup, reads the file back and checks it before putting it in place, and copies records you did not change byte for byte.\n- **Pages:** Document (contents and the changes not saved yet), Browse (read, find, where a name is used), Edit (the tree, find and replace, scripted edits), Equipment modules, Bulk / FMT (values of many modules in a grid, import and export formats, I/O and checkout sheets), Reports, Compare, Merge and Verify.\n- **Pages lead to each other.** A Verify finding or a Compare row opens its element in Browse or Edit; Compare can set a file against its last save; Merge makes a new document you can edit before saving.\n- **The command line is the old tools' own.** `DVFHX report ...`, `DVFHX verify ...` and the FMT verbs run FHXport's, FHXVerify's and FMTTools' code; `DVFHX --help` lists them.\n- **As fast as the tools it replaces** on the actions measured, from small files to exports of hundreds of megabytes, using less memory. Two things take a little longer: adding a file (it is indexed then, so jobs do not wait for it later), and saving a very large file after changing nearly every record, because the save is checked before it replaces the file."
     }
   },
   "launcher_download": {
