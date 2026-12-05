@@ -39,78 +39,19 @@
       "icon": "Tools\\DeltaV\\SuperOPCWatchit.ico"
     },
     {
-      "name": "DifFHX",
+      "name": "DVFHX",
       "tags": [
-        "verify"
-      ],
-      "system": "DeltaV",
-      "version": "15",
-      "desc": "Compare two DeltaV FHX exports \u2014 line by line, as configured modules, and as sequence logic \u2014 with the differences reported in Excel, PDF or HTML.",
-      "path": "Tools\\DeltaV\\DifFHX\\DifFHX.exe",
-      "help_file": "Tools\\DeltaV\\DifFHX\\DifFHX_help.txt",
-      "icon": "Tools\\DeltaV\\DifFHX\\DifFHX.ico"
-    },
-    {
-      "name": "FHXport",
-      "tags": [
+        "edit",
+        "verify",
         "convert",
-        "document",
-        "verify"
+        "document"
       ],
       "system": "DeltaV",
-      "version": "37",
-      "desc": "Turn a DeltaV FHX export into ready-made engineering reports (interlocks, alarms, IO, modules, equipment modules, phases, historian, named sets, PID tuning, interactive C&E Matrix, standalone WebFHX browser), estimate counts, historian OQ comparison, and full FHX verification. Replaces CEMatrix, WebFHX and FHXVerify.",
-      "path": "Tools\\DeltaV\\FHXport\\FHXport.exe",
-      "help_file": "Tools\\DeltaV\\FHXport\\FHXport_help.txt",
-      "icon": "Tools\\DeltaV\\FHXport\\FHXport.ico"
-    },
-    {
-      "name": "FHXEdit",
-      "tags": [
-        "edit"
-      ],
-      "system": "DeltaV",
-      "version": "23",
-      "desc": "Edit DeltaV FHX files in a tree view, with persistent AI Editor Assistant Bar, AI Toolbar, AI-assisted scripted edits, audit report generation (HTML/CSV/MD), and DeltaV Expression Workbench.",
-      "path": "Tools\\DeltaV\\FHXEdit\\FHXEdit.exe",
-      "help_file": "Tools\\DeltaV\\FHXEdit\\FHXEdit_help.txt",
-      "icon": "Tools\\DeltaV\\FHXEdit\\FHXEdit.ico"
-    },
-    {
-      "name": "EMTools",
-      "tags": [
-        "edit"
-      ],
-      "system": "DeltaV",
-      "version": "13",
-      "desc": "Build DeltaV Equipment Modules from templates with a visual logic editor, move class parameters in and out as CSV, and auto-comment SFC steps.",
-      "path": "Tools\\DeltaV\\EMTools\\EMTools.exe",
-      "help_file": "Tools\\DeltaV\\EMTools\\EMTools_help.txt",
-      "icon": "Tools\\DeltaV\\EMTools\\EMTools.ico"
-    },
-    {
-      "name": "FHXMerge",
-      "tags": [
-        "edit"
-      ],
-      "system": "DeltaV",
-      "version": "11",
-      "desc": "Merge two or more DeltaV FHX files, resolving conflicts element by element in a side-by-side view.",
-      "path": "Tools\\DeltaV\\FHXMerge\\FHXMerge.exe",
-      "help_file": "Tools\\DeltaV\\FHXMerge\\FHXMerge_help.txt",
-      "icon": "Tools\\DeltaV\\FHXMerge\\FHXMerge.ico"
-    },
-    {
-      "name": "FMTTools",
-      "tags": [
-        "edit"
-      ],
-      "system": "DeltaV",
-      "version": "10",
-      "desc": "Build, export and check DeltaV user-defined import/export formats and their data files. Replaces FMTMaker, FMTExport and ModExport.",
-      "path": "Tools\\DeltaV\\FMTTools\\FMTTools.exe",
-      "help_file": "Tools\\DeltaV\\FMTTools\\FMTTools_help.txt",
-      "icon": "Tools\\DeltaV\\FMTTools\\FMTTools.ico"
+      "version": "1",
+      "desc": "Every DeltaV FHX job in one window, on the files you add along the top: edit the tree, change many modules in a grid, build Equipment Modules, run the reports, compare, merge and verify, with one undo for all of it and nothing written until you save. Replaces DifFHX, FHXEdit, FHXMerge, FHXport, FMTTools and EMTools.",
+      "path": "Tools\\DeltaV\\DVFHX\\DVFHX.exe",
+      "help_file": "Tools\\DeltaV\\DVFHX\\DVFHX_help.txt",
+      "icon": "Tools\\DeltaV\\DVFHX\\DVFHX.ico"
     },
     {
       "name": "TuningAid",
