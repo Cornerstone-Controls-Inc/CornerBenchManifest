@@ -47,7 +47,7 @@
         "document"
       ],
       "system": "DeltaV",
-      "version": "2",
+      "version": "3",
       "desc": "Every DeltaV FHX job in one window, on the files you add along the top: edit the tree, change many modules in a grid, build Equipment Modules, run the reports, compare, merge and verify, with one undo for all of it and nothing written until you save. Replaces DifFHX, FHXEdit, FHXMerge, FHXport, FMTTools and EMTools.",
       "path": "Tools\\DeltaV\\DVFHX\\DVFHX.exe",
       "help_file": "Tools\\DeltaV\\DVFHX\\DVFHX_help.txt",
