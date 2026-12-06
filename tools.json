@@ -209,7 +209,7 @@
         "verify",
         "edit"
       ],
-      "version": "8",
+      "version": "9",
       "desc": "Read, compare, check and bulk-edit HMI graphics from DeltaV Live and Operate, FactoryTalk View and RSView32, ProVOX, ABB Freelance, Ignition and FactoryTalk Optix in one window. Replaces FTViewTools, ODFDiff, OperateTools and LiveTools.",
       "path": "Tools\\Graphics\\AlcHMIst\\AlcHMIst.exe",
       "help_file": "Tools\\Graphics\\AlcHMIst\\AlcHMIst_help.txt",
@@ -384,7 +384,7 @@
       "tags": [
         "document"
       ],
-      "version": "19",
+      "version": "20",
       "desc": "Pull tags, devices, symbols and line connections out of P&ID PDFs into tables and instrument loops. Can ask your work Copilot, through Slipstream, to double-check misread tags.",
       "path": "Tools\\PnID\\PIDReader\\PIDReader.exe",
       "help_file": "Tools\\PnID\\PIDReader\\PIDReader_help.txt",
