@@ -108,7 +108,7 @@
         "convert"
       ],
       "system": "DeltaV",
-      "version": "70",
+      "version": "71",
       "desc": "Convert DeltaV Operate graphics to DeltaV Live in a guided, step-by-step process, with mapping review, VBA translation, a design specification and validation tests.",
       "path": "Tools\\DeltaV\\Op2Live\\Op2Live.exe",
       "help_file": "Tools\\DeltaV\\Op2Live\\Op2Live_help.txt",
@@ -209,7 +209,7 @@
         "verify",
         "edit"
       ],
-      "version": "10",
+      "version": "11",
       "desc": "Read, compare, check and bulk-edit HMI graphics from DeltaV Live and Operate, FactoryTalk View and RSView32, ProVOX, ABB Freelance, Ignition and FactoryTalk Optix in one window. Replaces FTViewTools, ODFDiff, OperateTools and LiveTools.",
       "path": "Tools\\Graphics\\AlcHMIst\\AlcHMIst.exe",
       "help_file": "Tools\\Graphics\\AlcHMIst\\AlcHMIst_help.txt",
