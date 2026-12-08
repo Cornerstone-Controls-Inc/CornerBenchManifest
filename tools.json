@@ -620,6 +620,17 @@
       "path": "Tools\\Comms\\SuperComms\\SuperComms.exe",
       "help_file": "Tools\\Comms\\SuperComms\\SuperComms_help.txt",
       "icon": "Tools\\Comms\\SuperComms\\SuperComms.ico"
+    },
+    {
+      "name": "RestTool",
+      "tags": [
+        "connect"
+      ],
+      "version": "1",
+      "desc": "Browse, read and change data in web services by clicking instead of writing requests: QbD Vision, Apprentice, Syncade, PI Web API or any REST API with an OpenAPI file. Run a call for many rows, feed one answer into the next call, save lookups and chains, compare two answers and export everything to Excel.",
+      "path": "Tools\\Comms\\RestTool\\RestTool.exe",
+      "help_file": "Tools\\Comms\\RestTool\\RestTool_help.txt",
+      "icon": "Tools\\Comms\\RestTool\\RestTool.ico"
     }
   ],
   "Training": [
