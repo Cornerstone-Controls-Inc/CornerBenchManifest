@@ -36,7 +36,7 @@
     "P&ID Maker": "8",
     "TableX": "9",
     "FnR": "19",
-    "FollowSuit": "1",
+    "FollowSuit": "2",
     "SpecManager": "7",
     "ReTemplate": "3",
     "DemoCraft": "6",
@@ -1027,10 +1027,10 @@
     "FollowSuit": {
       "kind": "zip",
       "file": "FollowSuit.zip",
-      "sha256": "c82fdd61206ebd1eb43ea54d94b7d926b44c90352ecb682ff82fb011981d8bf2",
+      "sha256": "f53d16c5c83f2fd1db829cc5844235bd7d2f3746b9ccb60fa82199e948f45ab5",
       "enc": "cbpk1",
-      "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/FollowSuit.v1.zip.cbpk",
-      "notes": "# v1\n\n- **Repeat an edit across many files.** Change one file by hand, give FollowSuit the file before and after, and point it at the other files. It works out the change and makes it in each file it fits. Works on text files of any kind: FHX, XML and Live graphics exports, CSV, ini, scripts.\n- **No AI.** Every change comes from a rule learned from your example, shown in plain view. Nothing is sent anywhere.\n- **It asks instead of guessing.** Where your edit can be read more than one way, it shows a real file and what each reading would do to it, and applies only what you confirm. A rule that would change a large share of the files from one or two examples waits for your go-ahead.\n- **A change package, not changed originals.** The result goes to a new folder: the changed files (an FHX holds only the changed items, ready to import), a zip of changed Live graphics, a list of every edit, and a change log row per file.\n- **First release.** It handles changes that repeat the same way from file to file. Where a second example is needed (a number that steps, a name that follows the file), add one."
+      "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/FollowSuit.v2.zip.cbpk",
+      "notes": "# v2\n\n- **DeltaV Operate pictures.** FollowSuit now repeats an edit across .grf pictures (and .fds, .tbx, .fxg): change one picture in WorkSpace, point it at the others. It reads a picture as its objects and properties, colour table rows, bitmap images and VBA procedures, and changes values in any of them: colours, fonts, captions, animation sources, table rows, images, names and VBA code.\n- **Checked before it is written.** Every value is read back from the saved picture, and a VBA change is checked the way WorkSpace compiles it; a change that did not take or would not compile leaves that picture out, with the reason.\n- **Many examples at once.** Give a folder of files as they were and a folder of the same files after your changes (\"Two folders\"). Files are matched by name and every changed file is an example. Files you left alone on purpose can be kept out of the change.\n- **Questions show pictures readably.** A question about a picture shows what changes in its objects, not bytes.\n\n# v1\n\n- **Repeat an edit across many files.** Change one file by hand, give FollowSuit the file before and after, and point it at the other files. It works out the change and makes it in each file it fits. Works on text files of any kind: FHX, XML and Live graphics exports, CSV, ini, scripts.\n- **No AI.** Every change comes from a rule learned from your example, shown in plain view. Nothing is sent anywhere.\n- **It asks instead of guessing.** Where your edit can be read more than one way, it shows a real file and what each reading would do to it, and applies only what you confirm. A rule that would change a large share of the files from one or two examples waits for your go-ahead.\n- **A change package, not changed originals.** The result goes to a new folder: the changed files (an FHX holds only the changed items, ready to import), a zip of changed Live graphics, a list of every edit, and a change log row per file.\n- **First release.** It handles changes that repeat the same way from file to file. Where a second example is needed (a number that steps, a name that follows the file), add one."
     },
     "AlcHMIst": {
       "kind": "zip",
