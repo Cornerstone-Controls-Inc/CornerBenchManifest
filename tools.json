@@ -1,18 +1,4 @@
 {
-  "ABB": [
-    {
-      "name": "ABB Migration",
-      "tags": [
-        "convert"
-      ],
-      "system": "ABB",
-      "version": "16",
-      "desc": "Turns an ABB Freelance 2016 export into a DeltaV migration package: readable logic drawings, IO and tag lists, and what each block becomes in DeltaV. No Freelance licence needed.",
-      "path": "Tools\\ABB\\ABBMigration\\ABBMigration.exe",
-      "help_file": "Tools\\ABB\\ABBMigration\\ABBMigration_help.txt",
-      "icon": "Tools\\ABB\\ABBMigration\\ABBMigration.ico"
-    }
-  ],
   "DeltaV": [
     {
       "name": "DvHistExport",
@@ -151,19 +137,6 @@
       "icon": "Tools\\DeltaV\\DvVMManager\\DvVMManager.ico"
     },
     {
-      "name": "DVNormalizer",
-      "tags": [
-        "convert",
-        "verify"
-      ],
-      "system": "DeltaV",
-      "version": "7",
-      "desc": "Move a DeltaV database's modules onto a different module class library (PCSD by default): it matches the classes, shows what the change costs, and writes the converted modules. It can also turn a plant's classless modules into classes of their own, verified and simulated before and after.",
-      "path": "Tools\\DeltaV\\DVNormalizer\\DVNormalizer.exe",
-      "help_file": "Tools\\DeltaV\\DVNormalizer\\DVNormalizer_help.txt",
-      "icon": "Tools\\DeltaV\\DVNormalizer\\DVNormalizer.ico"
-    },
-    {
       "name": "UpgradeScout",
       "tags": [
         "verify"
@@ -216,6 +189,20 @@
       "icon": "Tools\\Graphics\\AlcHMIst\\AlcHMIst.ico"
     }
   ],
+  "Migration": [
+    {
+      "name": "Migr8DV",
+      "tags": [
+        "convert",
+        "verify"
+      ],
+      "version": "1",
+      "desc": "Migrate ABB Freelance, Rockwell Logix, Emerson PROVOX or a DeltaV database onto a DeltaV class library in one window: load the export, decide the classes, convert, check the import and write the reports, the FRS and the pictures. Replaces ABBMigration, Logix2dv, PVXMigration, DVNormalizer and FSTDecompiler.",
+      "path": "Tools\\Migration\\Migr8DV\\Migr8DV.exe",
+      "help_file": "Tools\\Migration\\Migr8DV\\Migr8DV_help.txt",
+      "icon": "Tools\\Migration\\Migr8DV\\Migr8DV.ico"
+    }
+  ],
   "Provox": [
     {
       "name": "PvxIO",
@@ -252,30 +239,6 @@
       "path": "Tools\\Provox\\PDXDiff\\PDXDiff.exe",
       "help_file": "Tools\\Provox\\PDXDiff\\PDXDiff_help.txt",
       "icon": "Tools\\Provox\\PDXDiff\\PDXDiff.ico"
-    },
-    {
-      "name": "FSTDecompiler",
-      "tags": [
-        "decode"
-      ],
-      "system": "Provox",
-      "version": "12",
-      "desc": "Turn Provox FST programs into readable pseudocode, stage by stage. Can also explain an FST in plain English through your work Copilot in Slipstream.",
-      "path": "Tools\\Provox\\FSTDecompiler\\FSTDecompiler.exe",
-      "help_file": "Tools\\Provox\\FSTDecompiler\\FSTDecompiler_help.txt",
-      "icon": "Tools\\Provox\\FSTDecompiler\\FSTDecompiler.ico"
-    },
-    {
-      "name": "PVXMigration",
-      "tags": [
-        "convert"
-      ],
-      "system": "Provox",
-      "version": "14",
-      "desc": "Generate DeltaV migration deliverables from Provox configuration data: appendix tables, the base build workbook and a Functional Requirements document.",
-      "path": "Tools\\Provox\\PVXMigration\\PVXMigration.exe",
-      "help_file": "Tools\\Provox\\PVXMigration\\PVXMigration_help.txt",
-      "icon": "Tools\\Provox\\PVXMigration\\PVXMigration.ico"
     }
   ],
   "Virtualization": [
@@ -315,18 +278,6 @@
       "path": "Tools\\AllenBradley\\EDSCatalog\\EDSCatalog.exe",
       "help_file": "Tools\\AllenBradley\\EDSCatalog\\EDSCatalog_help.txt",
       "icon": "Tools\\AllenBradley\\EDSCatalog\\EDSCatalog.ico"
-    },
-    {
-      "name": "Logix2dv",
-      "tags": [
-        "convert"
-      ],
-      "system": "Allen Bradley",
-      "version": "13",
-      "desc": "Convert Rockwell Studio 5000 programs (L5X or ACD) into proposed DeltaV modules you can import as FHX.",
-      "path": "Tools\\AllenBradley\\Logix2dv\\Logix2dv.exe",
-      "help_file": "Tools\\AllenBradley\\Logix2dv\\Logix2dv_help.txt",
-      "icon": "Tools\\AllenBradley\\Logix2dv\\Logix2dv.ico"
     },
     {
       "name": "ABCommission",

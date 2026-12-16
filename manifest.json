@@ -2,7 +2,6 @@
   "launcher_version": "22",
   "installer_url": "https://cornerstonecontrols1c.sharepoint.com/sites/ProjectEngineers/Shared%20Documents/General/Engineering%20Tools/CornerBench%20ToolSuite/CornerBench_Setup.zip?download=1",
   "tools": {
-    "ABB Migration": "16",
     "DvHistExport": "8",
     "SuperOPCWatchIt": "10",
     "DVFHX": "3",
@@ -14,20 +13,17 @@
     "VIMTools": "11",
     "DvScan": "15",
     "DvVMManager": "31",
-    "DVNormalizer": "7",
     "UpgradeScout": "8",
     "Doc2DV": "11",
     "AMSTools": "6",
     "AlcHMIst": "15",
+    "Migr8DV": "1",
     "PvxIO": "13",
     "PvxPDX": "18",
     "PDXDiff": "11",
-    "FSTDecompiler": "12",
-    "PVXMigration": "14",
     "VMCreds": "11",
     "ABComms": "9",
     "EDSCatalog": "8",
-    "Logix2dv": "13",
     "ABCommission": "11",
     "STReader": "10",
     "CornerPDF": "11",
@@ -60,8 +56,10 @@
     "BIExpert": "20"
   },
   "retired_tools": [
+    "ABB Migration",
     "CEMatrix",
     "CornerCode",
+    "DVNormalizer",
     "DifFHX",
     "DvStation",
     "EMTools",
@@ -72,11 +70,14 @@
     "FMTExport",
     "FMTMaker",
     "FMTTools",
+    "FSTDecompiler",
     "FTViewTools",
     "LiveTools",
+    "Logix2dv",
     "ModExport",
     "ODFDiff",
     "OperateTools",
+    "PVXMigration",
     "PunchList",
     "WebFHX"
   ],
@@ -1055,6 +1056,14 @@
       "enc": "cbpk1",
       "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/RestTool.v1.zip.cbpk",
       "notes": "# RestTool \u2014 release notes\n\n## v1 (2026-12-07) \u2014 first release\n\nRead and change data in web services by clicking, not by writing requests.\n\n- Connections: QbD Vision, Apprentice, Syncade (SOAP), PI Web API, and any REST API from\n  an OpenAPI / Swagger file. Several profiles per connection (QA, sandbox, dev...);\n  passwords and keys stay in Windows Credential Manager.\n- Every call is a form: pick it from the list on the left, fill the inputs, Send. Answers\n  show as a table; click an id, WebId or link to open the next call.\n- Run a call for many rows: from result rows, an Excel paste or a CSV / Excel file, with\n  every call listed before anything is sent; Stop, Retry failed, combined results.\n- Saved lookups and saved chains (\"list, then each row\") replayed with one click; chains\n  only read.\n- Compare two answers: the same call on another profile, or an earlier answer.\n- Export a table, its nested lists, or every level of a chain to one Excel workbook.\n\nThe sections below are the development history before v1.\n\n## Reading faster (2026-12-07)\n\n- Saved lookups: a call with its inputs, one double-click to run again.\n- Saved chains: \"list \u2192 for each row \u2192 for each row\" kept from what you just did, replayed\n  with one click (reads only); remembers the result filter and nested lists opened.\n- Compare two answers: the same call on another profile, an earlier answer, or two\n  picked in History; one row per difference.\n- Export: a table with its nested lists, or every level of a chain, into one workbook.\n\n## Phase 3 (2026-12-07)\n\n- Syncade connection: orders, BOMs, materials, containers, lots, equipment classes and\n  equipment as forms; blank operation templates; any CSOM / ASMX operation (counts as a write).\n- PI Web API connection: servers, databases, elements, attributes, points, values (current,\n  recorded, interpolated, plot, summary), event frames, search, value write. WebId cells and\n  Links URLs open by clicking; Next / Previous page on PI lists.\n- Any REST API: calls read from an OpenAPI 3 / Swagger 2 file (path or URL), with inputs,\n  defaults and example bodies (\"Use example\").\n- Sign-in for PI and Any REST API: Basic, NTLM, bearer, API key header, OAuth client credentials;\n  secrets kept in Windows Credential Manager.\n- Any GET / POST / PUT / PATCH / DELETE call on every REST connection.\n- All rows in one call: `{{all:column}}` and `{{all:{a}-{b}}}` in a bulk body; Copy column as\n  a JSON list.\n- Fixed: QbD Get Multiple Records answers were shown as unreadable text (compressed payload).\n\n## Phase 2 (2026-12-07)\n\n- Run a call for many rows: from selected result rows, Excel paste, or a CSV / Excel file;\n  inputs bound to columns or fixed values; body templates; every call listed before sending;\n  one at a time with Stop, Retry failed, Export results, combined results table.\n- Change a field in many records: fresh copies, before / after per record, unchanged skipped.\n- Export a result table to Excel or CSV.\n- Profiles: add, change and test inside the tool; Claude's active profile is left alone.\n- Bulk dialogs are pinned to the connection and profile they were opened on.\n\n## Phase 1 (2026-12-07)\n\n- QbD Vision and Apprentice connections, using the MCP servers' saved profiles.\n- Every call in each API's catalog as a form; live URL preview.\n- Results as tables, with tree and raw views; nested lists open in place.\n- Link cells open the record they name (`id`, `RMPId`, `ProductMaterialDefinition.ID`).\n- Pinned values fill matching fields in every call.\n- \"Edit as body\" loads a record into its Add-or-Edit call.\n- Writes locked by default, and confirmed one by one when unlocked.\n- Call history with replay; copy a table for Excel."
+    },
+    "Migr8DV": {
+      "kind": "zip",
+      "file": "Migr8DV.zip",
+      "sha256": "467b3e5a2ce844e47f28f627463885995643e1da7c6e39a940f7618842d4073d",
+      "enc": "cbpk1",
+      "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/Migr8DV.v1.zip.cbpk",
+      "notes": "## v1 (15 Dec 2026)\n\n**One migration tool for every source system.** Migr8DV replaces five tools: ABBMigration, Logix2dv, PVXMigration, DVNormalizer and FSTDecompiler. The launcher removes those five from its list.\n\n- **Pick the system, then the same steps for each**: Load, Scope, Map, Convert, Verify, Document. Freelance, Logix, PROVOX and DeltaV (moving a database onto another class library) each add the pages only they need.\n- **Where your old tool went**:\n  - *ABBMigration*: Freelance mode, with the drawn logic sheets, HMI bindings and ABB's own report.\n  - *Logix2dv*: Logix mode, with its project tree, ladder and FBD drawings, the equivalence proof, its settings and every output its Export page had. Several L5X/ACD files make one plant.\n  - *PVXMigration*: PROVOX mode, with its Scope answers, the appendices (copy them, edit them, build Basebuild, FHX and Bulk Edit from them) and the FRS. It reads a .PDX directly.\n  - *DVNormalizer*: DeltaV mode, with the block and parameter maps and Normalize (classless modules into classes).\n  - *FSTDecompiler*: PROVOX \u203a FST logic, the same viewer. Load decompiles every FST once, and Appendices B and H use the result.\n- **The same results for every system**: one report (HTML and Excel), one decisions file per job, the DeltaV import check on every FHX written, an FRS per controller, and pictures of each mapping.\n- **Command line**: `Migr8DV <system> <export> --out DIR` runs a job without the window. `Migr8DV <system> cli ...` is the old tool's own command line (Logix2dv's, DVNormalizer's, ABBMigration's, FSTDecompiler's `decompile`). `Migr8DV --selftest` runs every system's example.\n- **Jobs and decisions you already have open as before.** A decisions file from any of the five tools is read as it is.\n- The help (title bar, ?) has a \"Replaces\" column, so people moving over can find their tool's pages.\n\n### How it got here\n\n- **FSTDecompiler is part of PROVOX mode** (it retires with the other four).\n  - *Load decompiles the FSTs*: every FST in the ProVOX data, into \"fst\" in the output folder, once; later runs reuse it until the tables change (6 seconds for 220 FSTs the first time). Appendix B describes each FST's logic from it and Appendix H sees the channels driven from logic, without anyone running FSTDecompiler or filling in the Scope fields, which stay there to point somewhere else.\n  - *PROVOX \u203a FST logic*: FSTDecompiler's own viewer, on the job's FSTs: the searchable list, a tab per stage, Transpile to DeltaV SFC (Axiom), Explain this FST, copy and export.\n  - *Command line*: `Migr8DV provox cli decompile <tables> --out DIR` is FSTDecompiler's `decompile`.\n  - Explain makes Migr8DV one of the suite's AI tools: the AI choice in the title bar applies to it, and it starts off.\n\n- **The two open findings from the parity list are fixed.** *PROVOX*: Appendix B finds the decompiled FSTs through a new Scope answer (the FSTDecompiler output folder), where it used to look only in the folder the program started in. *Logix*: a plant job's extra files (source workbook and HTML, narrative PDF, carry audit, differential run) are written once per controller, and Verify's post-import comparison covers the whole plant; a tag sheet, which names one controller's signals, is said not to apply to a plant.\n\n- **The window finished (before the first release).**\n  - *Its own look*: an olive window with a lilac accent, and its own icon (a flock migrating in formation, the shape of the Delta in DeltaV), in place of PVXMigration's.\n  - *No old tool names on the pages*: the pages say what each step does, not which of the four tools did it. The help keeps one \"Replaces\" column, so people moving over know where their tool went.\n  - *The step rail marks progress*: a tick on a step that is done, and a count where something still needs you (\"Map \u00b7 4 to decide\", \"Convert \u00b7 2 waiting\", \"Verify \u00b7 1 failed\"). Map's pending tile says \"Waiting for Convert\".\n  - *The log folds away* on Load and Convert after a run that worke"
     }
   },
   "launcher_download": {
