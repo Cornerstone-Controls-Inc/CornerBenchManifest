@@ -94,7 +94,7 @@
         "convert"
       ],
       "system": "DeltaV",
-      "version": "72",
+      "version": "73",
       "desc": "Convert DeltaV Operate graphics to DeltaV Live in a guided, step-by-step process, with mapping review, VBA translation, a design specification and validation tests.",
       "path": "Tools\\DeltaV\\Op2Live\\Op2Live.exe",
       "help_file": "Tools\\DeltaV\\Op2Live\\Op2Live_help.txt",
@@ -172,6 +172,19 @@
       "path": "Tools\\DeltaV\\AMSTools\\AMSTools.exe",
       "help_file": "Tools\\DeltaV\\AMSTools\\AMSTools_help.txt",
       "icon": "Tools\\DeltaV\\AMSTools\\AMSTools.ico"
+    },
+    {
+      "name": "AlarmDB",
+      "tags": [
+        "verify",
+        "document"
+      ],
+      "system": "DeltaV",
+      "version": "1",
+      "desc": "Alarm rationalization for DeltaV: one master alarm database built from FHX exports, rationalized against the site's priority matrix with named approvals and a tamper-evident audit trail. Measures alarm performance from Event Chronicle history against ISA-18.2, writes the workshop workbook, Alarm Response Manual, rationalization report and an archive workbook, and writes approved changes back as FHX and Bulk Edit files checked offline before import.",
+      "path": "Tools\\DeltaV\\AlarmDB\\AlarmDB.exe",
+      "help_file": "Tools\\DeltaV\\AlarmDB\\AlarmDB_help.txt",
+      "icon": "Tools\\DeltaV\\AlarmDB\\AlarmDB.ico"
     }
   ],
   "Graphics": [
