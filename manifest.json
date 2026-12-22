@@ -1,5 +1,5 @@
 {
-  "launcher_version": "24",
+  "launcher_version": "25",
   "installer_url": "https://cornerstonecontrols1c.sharepoint.com/sites/ProjectEngineers/Shared%20Documents/General/Engineering%20Tools/CornerBench%20ToolSuite/CornerBench_Setup.zip?download=1",
   "tools": {
     "DvHistExport": "8",
@@ -80,6 +80,7 @@
     "OperateTools",
     "PVXMigration",
     "PunchList",
+    "VMTools",
     "WebFHX"
   ],
   "tool_downloads": {
@@ -1078,10 +1079,10 @@
   "launcher_download": {
     "kind": "exe",
     "file": "CornerBench.exe",
-    "sha256": "a8c581aa4d94e21991ff68f7f1eb9874d2f92e5f01ad44d62c6e1d89f001e692",
+    "sha256": "c46f65ea534d6032331375de29c3cd04de6af82d6c0ce7a450492bf0591c677c",
     "enc": "cbpk1",
-    "version": "24",
-    "sig": "a952f0474aa8bbcbf125226b34df10566875bd8f7004448ffe636ffe0057efbc7a85e05461efef815c2c1bcc10e7d086ecb7b25488bb6546e40a8e443502d605",
-    "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/CornerBench.v24.exe.cbpk"
+    "version": "25",
+    "sig": "ec33c70c019fde760f292902e9e58b2d2550b924be9f3064ef9e012866acbd2532c699a739feee43c3c116749aaa145479e0bc6ebc6e048724f48eebb6521304",
+    "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/CornerBench.v25.exe.cbpk"
   }
 }
