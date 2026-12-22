@@ -1,5 +1,5 @@
 {
-  "launcher_version": "22",
+  "launcher_version": "23",
   "installer_url": "https://cornerstonecontrols1c.sharepoint.com/sites/ProjectEngineers/Shared%20Documents/General/Engineering%20Tools/CornerBench%20ToolSuite/CornerBench_Setup.zip?download=1",
   "tools": {
     "DvHistExport": "8",
@@ -1078,10 +1078,10 @@
   "launcher_download": {
     "kind": "exe",
     "file": "CornerBench.exe",
-    "sha256": "bce88303ae26a7208c963d237e30eec805d3c7bd112f8f4f5612a419e0403cfc",
+    "sha256": "98ee4f81bb96e0409eba010278fde840ee53af9b8d1dacba826ba25c7d5ea127",
     "enc": "cbpk1",
-    "version": "22",
-    "sig": "e51e0213ce840a72e7fd1855fe3ead81dddb6441fc8d78960e2553f8a89a9b55df2b2950c7a47b183a4ac604f24923b021b8fe18393e4084e887b6c34b6c4404",
-    "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/CornerBench.v22.exe.cbpk"
+    "version": "23",
+    "sig": "ec372d70ed24a45a5c4c92e74075eab6962fbc77fec57a511d185d6fc14fe4d5cd1578338c0200c85336ed517527d4852fcdefb8dbac204a1e34aa1c156f620f",
+    "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/CornerBench.v23.exe.cbpk"
   }
 }
