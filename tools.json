@@ -33,7 +33,7 @@
         "document"
       ],
       "system": "DeltaV",
-      "version": "5",
+      "version": "6",
       "desc": "Every DeltaV FHX job in one window, on the files you add along the top: edit the tree, change many modules in a grid, build Equipment Modules, run the reports, compare, merge and verify, with one undo for all of it and nothing written until you save. Replaces DifFHX, FHXEdit, FHXMerge, FHXport, FMTTools and EMTools.",
       "path": "Tools\\DeltaV\\DVFHX\\DVFHX.exe",
       "help_file": "Tools\\DeltaV\\DVFHX\\DVFHX_help.txt",
@@ -57,7 +57,7 @@
         "simulate"
       ],
       "system": "DeltaV",
-      "version": "32",
+      "version": "33",
       "desc": "A digital twin of a DeltaV system: simulate an FHX configuration, connect to it over OPC UA, and run automated tests against it.",
       "path": "Tools\\DeltaV\\DvTwin\\DvTwin.exe",
       "help_file": "Tools\\DeltaV\\DvTwin\\DvTwin_help.txt",
@@ -70,7 +70,7 @@
         "train"
       ],
       "system": "DeltaV",
-      "version": "16",
+      "version": "17",
       "desc": "Run a DeltaV configuration's control logic offline against a simulated plant, with 2D/3D live views and repeatable test scenarios. No DeltaV or OPC needed.",
       "path": "Tools\\DeltaV\\DVEmu\\DVEmu.exe",
       "help_file": "Tools\\DeltaV\\DVEmu\\DVEmu_help.txt",
@@ -94,7 +94,7 @@
         "convert"
       ],
       "system": "DeltaV",
-      "version": "75",
+      "version": "76",
       "desc": "Convert DeltaV Operate graphics to DeltaV Live in a guided, step-by-step process, with mapping review, VBA translation, a design specification and validation tests.",
       "path": "Tools\\DeltaV\\Op2Live\\Op2Live.exe",
       "help_file": "Tools\\DeltaV\\Op2Live\\Op2Live_help.txt",
@@ -209,7 +209,7 @@
         "convert",
         "verify"
       ],
-      "version": "3",
+      "version": "4",
       "desc": "Migrate ABB Freelance, Rockwell Logix, Emerson PROVOX or a DeltaV database onto a DeltaV class library in one window: load the export, decide the classes, convert, check the import and write the reports, the FRS and the pictures. Replaces ABBMigration, Logix2dv, PVXMigration, DVNormalizer and FSTDecompiler.",
       "path": "Tools\\Migration\\Migr8DV\\Migr8DV.exe",
       "help_file": "Tools\\Migration\\Migr8DV\\Migr8DV_help.txt",
@@ -337,7 +337,7 @@
         "document",
         "ai"
       ],
-      "version": "12",
+      "version": "13",
       "desc": "Search all your help files at once \u2014 DeltaV Books Online, other .chm and old .hlp manuals, and PDFs \u2014 in one offline library, with a hit count per manual and an AI assistant to answer questions citing documentation topics.",
       "path": "Tools\\Documentation\\SuperDocs\\SuperDocs.exe",
       "help_file": "Tools\\Documentation\\SuperDocs\\SuperDocs_help.txt",
@@ -348,7 +348,7 @@
       "tags": [
         "document"
       ],
-      "version": "22",
+      "version": "23",
       "desc": "Pull tags, devices, symbols and line connections out of P&ID PDFs into tables and instrument loops. Can ask your work Copilot, through Slipstream, to double-check misread tags.",
       "path": "Tools\\PnID\\PIDReader\\PIDReader.exe",
       "help_file": "Tools\\PnID\\PIDReader\\PIDReader_help.txt",
@@ -405,7 +405,7 @@
         "verify",
         "testing"
       ],
-      "version": "9",
+      "version": "10",
       "desc": "Specification, Qualification & Punch List Workstation: ingest control narratives, audit FRS quality, generate FAT/IQ/OQ qualification protocols, track punch lists with bi-directional requirement traceability, and draft weekly status/site trip reports.",
       "path": "Tools\\Documentation\\SpecManager\\SpecManager.exe",
       "help_file": "Tools\\Documentation\\SpecManager\\SpecManager_help.txt",
@@ -445,7 +445,7 @@
         "document",
         "train"
       ],
-      "version": "13",
+      "version": "14",
       "desc": "Industrial audio walkthrough & podcast studio. Converts SOPs and manuals into spoken masterclasses using conceptual mental models and offline neural speech.",
       "path": "Tools\\AI\\CornerCast\\CornerCast.exe",
       "help_file": "Tools\\AI\\CornerCast\\CornerCast_help.txt",
@@ -467,7 +467,7 @@
       "tags": [
         "ai"
       ],
-      "version": "25",
+      "version": "26",
       "desc": "Install Cornerstone's AI add-ons \u2014 skills and tool servers for DeltaV FHX, graphics, OPC UA, alarms, remote machines and Emerson SMS \u2014 into Claude Code or Slipstream in one click.",
       "path": "Tools\\AI\\SkillExplorer\\SkillExplorer.exe",
       "help_file": "Tools\\AI\\SkillExplorer\\SkillExplorer_help.txt",
@@ -479,7 +479,7 @@
         "ai"
       ],
       "system": "",
-      "version": "15",
+      "version": "16",
       "desc": "Use the Microsoft 365 Copilot that comes with your work account as a coding assistant: chat about your files, let it plan and make changes with your approval, and undo any run.",
       "path": "Tools\\AI\\Slipstream\\Slipstream.exe",
       "help_file": "Tools\\AI\\Slipstream\\Slipstream_help.txt",
@@ -491,7 +491,7 @@
         "ai"
       ],
       "system": "",
-      "version": "8",
+      "version": "9",
       "desc": "Offline AI inference engine (Qwen3.5-4B + llama-server). Optional standalone install for air-gapped plant operation; enables local AI across SuperDocs, DVFHX, TestPilot, and other suite tools without internet.",
       "path": "Tools\\AI\\LocalModel\\LocalModel.exe",
       "help_file": "Tools\\AI\\LocalModel\\LocalModel_help.txt",
@@ -503,7 +503,7 @@
         "ai"
       ],
       "system": "",
-      "version": "6",
+      "version": "7",
       "desc": "Mask Center: set up the data-protection mask that hides customer names, sites, people, hosts and addresses before anything reaches a cloud AI. Build each customer's dictionary, preview and export masked copies, and export the AI audit trail. Also opens from the AI card and every tool's AI menu.",
       "path": "Tools\\AI\\DataMask\\DataMask.exe",
       "help_file": "Tools\\AI\\DataMask\\DataMask_help.txt",
@@ -516,7 +516,7 @@
         "ai"
       ],
       "system": "DeltaV",
-      "version": "14",
+      "version": "15",
       "desc": "Automated GUI & display test runner: open screens, verify labels and faceplates, execute multi-expectation visual playbooks, and generate standalone audit reports.",
       "path": "Tools\\DeltaV\\TestPilot\\TestPilot.exe",
       "help_file": "Tools\\DeltaV\\TestPilot\\TestPilot_help.txt",
@@ -553,7 +553,7 @@
       "tags": [
         "connect"
       ],
-      "version": "17",
+      "version": "18",
       "desc": "Remote-control Windows and DeltaV machines over RDP, including ones other tools cannot reach, and record repetitive jobs as reusable automations across many machines. Passwords are never saved.",
       "path": "Tools\\Remote\\CornerRDP\\CornerRDP.exe",
       "help_file": "Tools\\Remote\\CornerRDP\\CornerRDP_help.txt",
@@ -605,7 +605,7 @@
         "verify"
       ],
       "system": "Syncade",
-      "version": "11",
+      "version": "12",
       "desc": "Read, compare and edit Syncade recipe libraries (.rax, .rxf) offline: see each recipe as a drawing and in plain language, trace where parameter values come from, generate design specifications, and check the interface to DeltaV.",
       "path": "Tools\\Syncade\\SyncadeRecipe\\SyncadeRecipe.exe",
       "help_file": "Tools\\Syncade\\SyncadeRecipe\\SyncadeRecipe_help.txt",
@@ -643,7 +643,7 @@
         "decode"
       ],
       "system": "Syncade",
-      "version": "22",
+      "version": "23",
       "desc": "Business Integrator Studio & Control Cockpit: visually trace and inspect DynamicWS pipelines, test XSLT transformations offline, diagnose and repair queue message payloads, and validate integration configs.",
       "path": "Tools\\Syncade\\BIExpert\\BIExpert.exe",
       "help_file": "Tools\\Syncade\\BIExpert\\BIExpert_help.txt",
