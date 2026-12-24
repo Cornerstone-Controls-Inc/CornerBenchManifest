@@ -7,7 +7,7 @@
     "DVFHX": "5",
     "TuningAid": "10",
     "DvTwin": "32",
-    "DVEmu": "15",
+    "DVEmu": "16",
     "OPCBridge": "9",
     "Op2Live": "75",
     "VIMTools": "11",
@@ -39,10 +39,10 @@
     "DemoCraft": "6",
     "CornerCast": "13",
     "MP4Transcribe": "9",
-    "SkillExplorer": "24",
-    "Slipstream": "14",
-    "LocalModel": "7",
-    "DataMask": "5",
+    "SkillExplorer": "25",
+    "Slipstream": "15",
+    "LocalModel": "8",
+    "DataMask": "6",
     "TestPilot": "14",
     "ByteWright": "7",
     "Patina": "8",
@@ -580,12 +580,12 @@
     "SkillExplorer": {
       "kind": "zip",
       "file": "SkillExplorer.zip",
-      "sha256": "3a6bc126e5bffd82df8e307b03c0be0075611ab53790aeaa51e911e75eba2331",
+      "sha256": "082a1294444e1bfb7858a33b73b68c12e935a97df2f43d3ddb4fada7a085e0be",
       "enc": "cbpk1",
       "components": [
         {
           "id": "app",
-          "sha256": "f66d56d9cc71d61bf8cd957aef39fa5ef7d244489f0338067e354b9d8d1be94c",
+          "sha256": "a7f195f2e90a7ac35c53a771963f27f6464801d8a45bebec43357007f074d1c3",
           "enc": "cbpk1",
           "include": [
             "SkillExplorer.exe",
@@ -597,129 +597,149 @@
             "_internal/catalog.cp313-win_amd64.pyd",
             "_internal/installer.cp313-win_amd64.pyd"
           ],
-          "bytes": 52054511,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.app.f66d56d9cc71.zip.cbpk"
+          "bytes": 52077886,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.app.a7f195f2e90a.zip.cbpk"
         },
         {
           "id": "skills",
-          "sha256": "a4427dddea2ba1858a3fd05281763d5cdbc28761e195bc19f0c3baa68414f0f9",
+          "sha256": "fd2ff6af68a4b51cf0d91082eba44cb10b73d9d07a59050be1b2a27c133dabc9",
           "enc": "cbpk1",
           "include": [
             "_internal/skills/**"
           ],
-          "bytes": 22619197,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.skills.a4427dddea2b.zip.cbpk"
+          "bytes": 22618665,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.skills.fd2ff6af68a4.zip.cbpk"
         },
         {
           "id": "srv-sms",
-          "sha256": "df80c64449ba1891372a0bde66706059e1297da1b29fadbc814edc02182d79f0",
+          "sha256": "0a02dbb8ef1eec61875d21ccd231c9831eb6387e6f637c53ff9df7052c773b7f",
           "enc": "cbpk1",
           "include": [
             "_internal/servers/sms/**"
           ],
-          "bytes": 359223558,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-sms.df80c64449ba.zip.cbpk"
+          "bytes": 358822951,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-sms.0a02dbb8ef1e.zip.cbpk"
         },
         {
           "id": "srv-remote",
-          "sha256": "a2a61e5b3809a0ea05b80170a556db52a0b84557c2b286c10f8b29a5bb94969f",
+          "sha256": "59428271195ae944dc1687105e7ae3b7b858641b6454e06c15aa8a770e1e115f",
           "enc": "cbpk1",
           "include": [
             "_internal/servers/remote/**"
           ],
-          "bytes": 177118187,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-remote.a2a61e5b3809.zip.cbpk"
+          "bytes": 176679806,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-remote.59428271195a.zip.cbpk"
         },
         {
           "id": "srv-chronicle",
-          "sha256": "fee037483042fb415091fe654659109427ddc345d267eca16cd0ebe98ed7f1fa",
+          "sha256": "fc10ffd28421e13d98e68591909ed8c75a39d0c0e3becffdbaec5fd3b31200fe",
           "enc": "cbpk1",
           "include": [
             "_internal/servers/chronicle/**"
           ],
-          "bytes": 165499104,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-chronicle.fee037483042.zip.cbpk"
+          "bytes": 165097869,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-chronicle.fc10ffd28421.zip.cbpk"
         },
         {
           "id": "srv-opcua",
-          "sha256": "c50c025f9e5715d64579931b16bc5fa1d7bb4cc5de0964c42723ef3d42f9eb8e",
+          "sha256": "43cb7ce800286e644bb276dfed97f08c211612e0e08acb7b821a848f97bc9645",
           "enc": "cbpk1",
           "include": [
             "_internal/servers/opcua/**"
           ],
-          "bytes": 168994063,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-opcua.c50c025f9e57.zip.cbpk"
+          "bytes": 168593232,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-opcua.43cb7ce80028.zip.cbpk"
         },
         {
           "id": "srv-grf",
-          "sha256": "b531cc3916fda2cb7063455d07f051f6c4bcb1f1f58c355de9cea7fb2c958eed",
+          "sha256": "0acb405c9d0345e82f46a382a845a22f460bd63e670ce826739d95091fefef09",
           "enc": "cbpk1",
           "include": [
             "_internal/servers/grf/**"
           ],
-          "bytes": 157616487,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-grf.b531cc3916fd.zip.cbpk"
+          "bytes": 157215883,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-grf.0acb405c9d03.zip.cbpk"
         },
         {
           "id": "srv-syncade",
-          "sha256": "f5ca3609f46a006909705e0f4e8aaf62d61231335ba553f3492279d748d12802",
+          "sha256": "fe3b4aa6d948ecf789b0793a25443428d70074cf39917a05a527caf770a16b35",
           "enc": "cbpk1",
           "include": [
             "_internal/servers/syncade/**"
           ],
-          "bytes": 167563723,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-syncade.f5ca3609f46a.zip.cbpk"
+          "bytes": 167162701,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-syncade.fe3b4aa6d948.zip.cbpk"
         },
         {
           "id": "srv-logix",
-          "sha256": "add2c0b2d4388336f35a2c8f39c73a272f4adcd3910a8b5f6d50147d30599b72",
+          "sha256": "35cf49cbb2d6a9dd0ec290dae8e9a4d07a55d0cacef16c0dde292fc806484758",
           "enc": "cbpk1",
           "include": [
             "_internal/servers/logix/**"
           ],
-          "bytes": 154950210,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-logix.add2c0b2d438.zip.cbpk"
+          "bytes": 154549374,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-logix.35cf49cbb2d6.zip.cbpk"
         },
         {
           "id": "srv-fhx",
-          "sha256": "beb02234e071fd127131d1722e0b2b5a3be89034d71d1afee3e266a59d8529aa",
+          "sha256": "e1d9e4ae83b3d1114516983e7b721580ce53757e83cea1e064c05924f331be1b",
           "enc": "cbpk1",
           "include": [
             "_internal/servers/fhx/**"
           ],
-          "bytes": 158456903,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-fhx.beb02234e071.zip.cbpk"
+          "bytes": 158056265,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-fhx.e1d9e4ae83b3.zip.cbpk"
         },
         {
           "id": "srv-apprentice",
-          "sha256": "35c81b01d77fc1821abe1061cac9d34b23b9a2a49bc36cd37cefd04aa90a5f5e",
+          "sha256": "112d0db5a2318f6d58e4f12e4bdad8fbeaa75222da89bfa3ce71d01a1d2e2031",
           "enc": "cbpk1",
           "include": [
             "_internal/servers/apprentice/**"
           ],
-          "bytes": 165472777,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-apprentice.35c81b01d77f.zip.cbpk"
+          "bytes": 165071481,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-apprentice.112d0db5a231.zip.cbpk"
+        },
+        {
+          "id": "srv-qbdvision",
+          "sha256": "9f083a2be3eed7cbaab76c46bba480b1341677b28b307669cdff0ea8b612ffc6",
+          "enc": "cbpk1",
+          "include": [
+            "_internal/servers/qbdvision/**"
+          ],
+          "bytes": 165030934,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-qbdvision.9f083a2be3ee.zip.cbpk"
+        },
+        {
+          "id": "srv-enigma",
+          "sha256": "85d3c9a74f5a0668fd43f1a68178d1634afdca570b3134158dc235cc580f0873",
+          "enc": "cbpk1",
+          "include": [
+            "_internal/servers/enigma/**"
+          ],
+          "bytes": 358827812,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-enigma.85d3c9a74f5a.zip.cbpk"
         },
         {
           "id": "deps",
-          "sha256": "39633243697c723d5007eb8ee3aa121889f61d1c4fa1de032567794cdc2d10f9",
+          "sha256": "d7d80da3c7970cb662993ecafef661b4b991fd8d0ba6f1ed858f69fb6d30a980",
           "enc": "cbpk1",
           "include": [
             "**"
           ],
-          "bytes": 240111771,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.deps.39633243697c.zip.cbpk"
+          "bytes": 74679627,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.deps.d7d80da3c797.zip.cbpk"
         }
       ],
-      "notes": "## v24\n\n- **The connectors carry the current data mask.** Every connector (FHX, graphics, Logix, OPC UA, remote, SMS, Syncade, Apprentice, Chronicle, QbDVision) is rebuilt with the mask as it is now. What a connector hands Claude Code is masked unless the folder it comes from is marked as not customer data (\"Unmasked\" is no longer a setting of your own), and a person, company or place told by the words around it is masked without being listed.\n- **A picture a connector returns is not sent; what it says is.** While the mask applies, a picture (a rendered display, a screenshot of a remote desktop) stays on this PC. It is read here and its text goes to Claude Code in its place, masked. Under \"shape only\" and \"outline only\" a picture is not sent at all, as before.\n- **QbDVision connector.** New in the list: it reads a QbDVision project's processes, unit operations, parameters, materials, quality attributes, batches and samples, and can add or edit records, with your own QbDVision API key or sign-in. It was written earlier and had not been built into a release until now.\n- **Each send says which mask sent it.** The record of what a connector handed over now holds the date of its mask's rules, and a PC's policy, or a customer folder's, can ask for a current one (`mask_rules_min`): a connector with an older mask then hands over nothing and says to update.\n\n## v23\n\n- **Text line lengths read correctly.** On about one text or data link in five, v21's graphics server reported MaxCharactersPerLine 256 or 512 too high (80 read as 336). It now reports the value WorkSpace shows. Setting that property no longer clears the byte next to it, and a caption changed on such a text is laid out with the real limit. Nothing else changes from v21.\n\n## v21\n\n- **The graphics server runs the suite's new graphics engine.** The GRF server now reads and renames Operate pictures inside itself, on the engine the rest of the suite uses, instead of starting a separate engine program. Its tools, report columns and rename preview work as before.\n- **Values read as iFIX gives them.** A tag's source names the tag its connection holds, not leftover text. Pictures are named after their file, and about 85 objects the old engine lost are now read.\n- **Renames do exactly what the preview listed.** An apply writes the edits its preview showed, and nothing else. With expressions turned off, an expression and the tag references stored behind it are both left alone; the old engine skipped the text but still changed some of those references.\n- **Faster on large pictures.** Indexing 289 pictures from one plant takes 5.9 s, against 7.7 s before.\n\n## v20\n\n- **Remove from the Skills tab.** \"Remove installed...\" deletes the installed copy of a skill and \"Remove backup...\" deletes one of its backups (you pick which when there are several). Each asks first, only plain folders inside the skills folder are ever touched, and the buttons are greyed out when there is nothing to remove.\n- **\"Bundled tool\" is checked.** A skill shows the chip only when its program is really in the catalog; otherwise it shows \"tool missing\".\n- **Broken catalog entries are reported.** An entry that cannot be loaded no longer vanishes silently: the footer warns how many were skipped and the tooltip lists which and why.\n- **Small fix.** \"1 file\" instead of \"1 files\".\n\n## v19\n\n- **The tool servers honour the data mask.** With Cloud AI masked, what the FHX, GRF and other servers return to Claude Code is masked, and names Claude sends back are unmasked, so searches still find the real tags.\n- **Tool descriptions use made-up examples.** The Syncade and FHX descriptions quoted a real server, material, lot and customer name to every model that listed them.\n- **AI starts off, in four modes.** The AI button in the title bar now chooses Off, Local AI only, Cloud AI masked or Cloud AI unmasked, and every tool starts with AI off. Off and Local AI only stop anything being sent to a cloud AI. Where a tool has no AI featur"
+      "notes": "## v25\n\n- **Enigma connector.** New in the list: it puts a question to Enigma, Emerson's documentation assistant, and returns the answer with the documents it cites. Questions go out through the data mask with a standing instruction to keep customer, site and person names out. It uses your own Emerson sign-in, or Emerson's API with a subscription key where one is configured.\n- **Smaller updates.** The Enigma and QbDVision connectors are each their own piece of the download, like the others, so a change to one no longer re-sends the rest.\n\n## v24\n\n- **The connectors carry the current data mask.** Every connector (FHX, graphics, Logix, OPC UA, remote, SMS, Syncade, Apprentice, Chronicle, QbDVision) is rebuilt with the mask as it is now. What a connector hands Claude Code is masked unless the folder it comes from is marked as not customer data (\"Unmasked\" is no longer a setting of your own), and a person, company or place told by the words around it is masked without being listed.\n- **A picture a connector returns is not sent; what it says is.** While the mask applies, a picture (a rendered display, a screenshot of a remote desktop) stays on this PC. It is read here and its text goes to Claude Code in its place, masked. Under \"shape only\" and \"outline only\" a picture is not sent at all, as before.\n- **QbDVision connector.** New in the list: it reads a QbDVision project's processes, unit operations, parameters, materials, quality attributes, batches and samples, and can add or edit records, with your own QbDVision API key or sign-in. It was written earlier and had not been built into a release until now.\n- **Each send says which mask sent it.** The record of what a connector handed over now holds the date of its mask's rules, and a PC's policy, or a customer folder's, can ask for a current one (`mask_rules_min`): a connector with an older mask then hands over nothing and says to update.\n\n## v23\n\n- **Text line lengths read correctly.** On about one text or data link in five, v21's graphics server reported MaxCharactersPerLine 256 or 512 too high (80 read as 336). It now reports the value WorkSpace shows. Setting that property no longer clears the byte next to it, and a caption changed on such a text is laid out with the real limit. Nothing else changes from v21.\n\n## v21\n\n- **The graphics server runs the suite's new graphics engine.** The GRF server now reads and renames Operate pictures inside itself, on the engine the rest of the suite uses, instead of starting a separate engine program. Its tools, report columns and rename preview work as before.\n- **Values read as iFIX gives them.** A tag's source names the tag its connection holds, not leftover text. Pictures are named after their file, and about 85 objects the old engine lost are now read.\n- **Renames do exactly what the preview listed.** An apply writes the edits its preview showed, and nothing else. With expressions turned off, an expression and the tag references stored behind it are both left alone; the old engine skipped the text but still changed some of those references.\n- **Faster on large pictures.** Indexing 289 pictures from one plant takes 5.9 s, against 7.7 s before.\n\n## v20\n\n- **Remove from the Skills tab.** \"Remove installed...\" deletes the installed copy of a skill and \"Remove backup...\" deletes one of its backups (you pick which when there are several). Each asks first, only plain folders inside the skills folder are ever touched, and the buttons are greyed out when there is nothing to remove.\n- **\"Bundled tool\" is checked.** A skill shows the chip only when its program is really in the catalog; otherwise it shows \"tool missing\".\n- **Broken catalog entries are reported.** An entry that cannot be loaded no longer vanishes silently: the footer warns how many were skipped and the tooltip lists which and why.\n- **Small fix.** \"1 file\" instead of \"1 files\".\n\n## v19\n\n- **The tool servers honour the data mask.** With Cloud AI masked, what the FHX, GRF and other serve"
     },
     "DVEmu": {
       "kind": "zip",
       "file": "DVEmu.zip",
-      "sha256": "7eae3255aa6184769b74d4d89582d19fc052adc5e053db38b79fef4f31c62b7c",
+      "sha256": "171639f64de35fde4c04a72cc074e45451c744a01c0fdb87cd30abb0ab06a861",
       "enc": "cbpk1",
-      "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/DVEmu.v15.zip.cbpk",
-      "notes": "# v15\n\n- **Operate pictures read by the suite's new graphics engine.** When DVEmu builds a plant model from Operate pictures (a .grf or a whole PIC folder), it now reads them with the engine the rest of the suite uses. Each tag is read from the connection the picture holds rather than from leftover text, and a few objects the old reader dropped are now read. Nothing else in DVEmu changes.\n\n# v14\n\n- **Plant model from the command line.** `--flowsheet FILE` runs a scenario, sweep or coverage with the plant model on, from a flowsheet file or a project.\n- **Coverage names what is not read.** It lists records DVEmu drops (for example historian points inside a module), block parameters written as PARAMETER records, and batch phase classes with no logic or no command interface, and a scenario or sweep run warns about them.\n- **Alarm limits follow DeltaV.** A module alarm picks its limit from the block attribute it names, with the instance override beating the class value, which beats the block default.\n- **Device blocks follow the vendor help.** DC and EDC state masks and the undefined-position cases now behave as documented; a device with no enabled state is labelled Unconfigured (DVEmu).\n- **Sweeps** only fail a run on a reached metric, and say so when there is none.\n\n# v13\n\n- **The Axiom trace button is gone.** It claimed a formal check it did not make.\n\n# v12\n\n- **Axiom as an AI provider.** Wherever this tool offers AI help, Axiom can now answer instead of Copilot or Claude, and the No-AI Lock keeps it there.\n- **Long FHX text handled the DeltaV way.** Text too long for DeltaV to take in one piece (long scripts, expressions, descriptions) is split into 4,000-character pieces the way DeltaV writes it, and read back whole, so imports no longer fail with \"maximum token length exceeded\".\n- **AI choice in the title bar.** A button beside the light/dark switch shows which AI the suite is using and switches it between Axiom, Copilot, Claude and a local model. It can also turn on the Customer No-AI Lock, which keeps every CornerStone tool on Axiom: local and deterministic, with nothing sent to the cloud.\n\n# v11\n\nThe emulated plant's instruments now raise their own alarms, and the whole FAT process is built in.\n\n- **AI and PID blocks compute their alarms.** HI_HI, HI, LO and LO_LO flags on PV, and a PID's DV_HI and DV_LO on PV minus SP, are worked out with hysteresis. Modules read these flags, and before this they stayed UNKNOWN, so alarm-driven logic never saw an alarm.\n- **Configured ranges survive loading.** Where the export had configured a scale such as OUT_SCALE.EU100 = 10000 but the record itself was absent, the default 0-100 was written over it, which put 25 modules of one plant on the wrong range. A default no longer replaces a value that is already there.\n- **Transmitters rest inside their band.** A percent-channel input is read as 0-100 whatever its XD_SCALE says, and a transmitter whose mid-scale would sit in an alarm band now rests in the part of the band its range can actually reach.\n- **A new FAT test entry under Test.** Generate cases from the open export, run them on a fresh emulator and export the executed record in one dialog, with an AI Synthesize option (Axiom, local model, Copilot, Claude on your Claude Code login, or the rule engine). The same dialog is in DvTwin.\n- **Block inspector: Trace.** A Trace button traces upstream logic and evaluates live interlocks with Axiom's E-Graph, and shows a message if the trace cannot be launched.\n- **Step state is readable from outside.** Reading MODULE/STEP/ACTIVE or /TIME for a module chart, or for a composite chart such as EM/COMMAND_00002/S0100/ACTIVE, answers as a faceplate or OPC client would see it.\n- **Comparing two exports.** Suggested name rules now come from the suite's shared matcher (the one DifFHX uses) and unit-bound phases are paired by class name. A signal that moves on every scan is reduced to where it set off, turned and came to rest rather than a row per scan,"
+      "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/DVEmu.v16.zip.cbpk",
+      "notes": "# v16\n\n- **Masked unless the folder is marked as not customer data.** Everything sent to a cloud AI is masked, unless the folder it comes from has been marked as not customer data (the AI menu in the title bar, \"Mark a folder as not customer data\u2026\"). \"Unmasked\" is no longer a setting of your own, and an earlier choice of it now sends masked. The mark is kept in your own settings; nothing is written in the folder, and a file opened from somewhere else is masked again.\n- **Names nobody listed are masked where they are found.** A person, company or place told by the words around it (\"Prepared by\", \"Dr.\", \"Ltd\") is masked in what is sent, by rule. The local model is no longer asked.\n- **A tag's instrument letters are kept after a hyphen too.** `FIC-101` and `FIC_101` keep `FIC`, as `FIC101` always did, when three or more digits follow. With fewer (`PCI-3`) the letters are masked like any other short abbreviation.\n- **Each send says which mask sent it.** Every tool carries the copy of the mask it was built with. The record of a send now holds the date of that copy's rules, and a PC's policy, or a customer folder's, can ask for a current one (`mask_rules_min`): a tool with an older mask then sends nothing to a cloud AI and says to update.\n- **Axiom is retired.** It is no longer an AI choice in the title bar, and the launcher removes it. Work that needs a model goes to the local model, Copilot or Claude.\n\n# v15\n\n- **Operate pictures read by the suite's new graphics engine.** When DVEmu builds a plant model from Operate pictures (a .grf or a whole PIC folder), it now reads them with the engine the rest of the suite uses. Each tag is read from the connection the picture holds rather than from leftover text, and a few objects the old reader dropped are now read. Nothing else in DVEmu changes.\n\n# v14\n\n- **Plant model from the command line.** `--flowsheet FILE` runs a scenario, sweep or coverage with the plant model on, from a flowsheet file or a project.\n- **Coverage names what is not read.** It lists records DVEmu drops (for example historian points inside a module), block parameters written as PARAMETER records, and batch phase classes with no logic or no command interface, and a scenario or sweep run warns about them.\n- **Alarm limits follow DeltaV.** A module alarm picks its limit from the block attribute it names, with the instance override beating the class value, which beats the block default.\n- **Device blocks follow the vendor help.** DC and EDC state masks and the undefined-position cases now behave as documented; a device with no enabled state is labelled Unconfigured (DVEmu).\n- **Sweeps** only fail a run on a reached metric, and say so when there is none.\n\n# v13\n\n- **The Axiom trace button is gone.** It claimed a formal check it did not make.\n\n# v12\n\n- **Axiom as an AI provider.** Wherever this tool offers AI help, Axiom can now answer instead of Copilot or Claude, and the No-AI Lock keeps it there.\n- **Long FHX text handled the DeltaV way.** Text too long for DeltaV to take in one piece (long scripts, expressions, descriptions) is split into 4,000-character pieces the way DeltaV writes it, and read back whole, so imports no longer fail with \"maximum token length exceeded\".\n- **AI choice in the title bar.** A button beside the light/dark switch shows which AI the suite is using and switches it between Axiom, Copilot, Claude and a local model. It can also turn on the Customer No-AI Lock, which keeps every CornerStone tool on Axiom: local and deterministic, with nothing sent to the cloud.\n\n# v11\n\nThe emulated plant's instruments now raise their own alarms, and the whole FAT process is built in.\n\n- **AI and PID blocks compute their alarms.** HI_HI, HI, LO and LO_LO flags on PV, and a PID's DV_HI and DV_LO on PV minus SP, are worked out with hysteresis. Modules read these flags, and before this they stayed UNKNOWN, so alarm-driven logic never saw an alarm.\n- **Configured ranges survive loading.** Where the export had configured a"
     },
     "SuperComms": {
       "kind": "zip",
@@ -844,10 +864,10 @@
     "Slipstream": {
       "kind": "zip",
       "file": "Slipstream.zip",
-      "sha256": "190444d3f3dc79e750124d80c75295581fd718d34d058f456af9de5717f44da8",
+      "sha256": "4c0b9df245ab681e8203fe34c0840a2911749689dfac6fac813cd9775a5b14a9",
       "enc": "cbpk1",
-      "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/Slipstream.v14.zip.cbpk",
-      "notes": "# Slipstream \u2014 release notes\n\n## v14\n\nFixes and internal cleanup.\n\n## v13\n\n- **Masked, unmasked or off.** The AI pill chooses whether Copilot gets masked text, the real text or nothing at all; with the mask on, the chat still shows real names.\n- **Searches UTF-16 FHX exports.** A DeltaV export was read as binary, so search said \"no matches\". Exports over 32 MB are searched line by line (an 852 MB export in about 30 seconds).\n- **Copilot finishes the job.** A search result cut to fit ends with the call for the next rows, and an answer that says it is unfinished is sent back once to carry on.\n- **Runs from the command line.** `Slipstream.exe --help` lists its commands, and a command runs without opening the window, with output that can be piped. Started with no arguments, or with a file, it opens the window as before.\n- **AI starts off, in four modes.** The AI button in the title bar now chooses Off, Local AI only, Cloud AI masked or Cloud AI unmasked, and every tool starts with AI off. Off and Local AI only stop anything being sent to a cloud AI. Where a tool has no AI feature, the button is greyed out.\n- **The data mask.** With Cloud AI masked, customer names, sites, people, computer names, addresses and other free text are replaced with stand-ins before anything leaves this PC, and put back in the answer, so files keep their structure and the tool still shows real names. **Mask Center**, opened from the AI menu, shows and edits what is masked.\n- **AI-usage record.** \"Show the AI-usage record\u2026\" in the AI menu saves what this PC's log shows was sent to which cloud AI, masked or not. It replaces the Non-AI Compliance Certificate, which claimed more than the log can show.\n- **Local AI on the new local model.** Local AI only asks Qwen3.5-4B (LocalModel v6), which answers faster and passed more of the suite's AI jobs than the model before it.\n\n## v12 (2026-10-19)\n\n- **AI choice in the title bar.** A button beside the light/dark switch shows which AI the suite is using and switches it between Axiom, Copilot, Claude and a local model. It can also turn on the Customer No-AI Lock, which keeps every CornerStone tool on Axiom: local and deterministic, with nothing sent to the cloud.\n\n## v11 (2026-10-14)\n\nSharePoint search removed, shorter action bar.\n\n- **Removed Non-Functional SharePoint RAG & `/sharepoint`.** Cleaned up the `/sharepoint` command and `\ud83c\udfe2 SharePoint \u25be` action dropdown. Microsoft Copilot's Commercial Data Protection tier grounds strictly on the web without tenant Graph access, so phantom SharePoint search instructions were removed from agent preambles.\n- **Streamlined Action Bar.** Reduced composer dropdown actions to three focused menus: `\u26a1 Workflow`, `\ud83d\udcc4 Deliverables`, and `\ud83e\uddf9 Chat`.\n- **Its own icon on the taskbar.** The tool now gives Windows its own identity and puts its icon on the window itself, so it groups and shows under its own icon on the taskbar instead of a generic one.\n\n## v9 (2026-10-03)\n\n- **A window colour of its own.** Every tool in the suite now has its own colour, where nine of them used to share one navy. The title bar is a deeper shade of it.\n- **Light and dark both read.** Text on a coloured button picks dark or white ink to suit the colour, and the window's own colours follow the light/dark switch instead of keeping the mode it opened in.\n\n## v8 (2026-10-02)\n\n**Native HTML Report Authoring (`write_html_report`) & Executive Deliverable Formatting.**\n\n- **Agent Tool `write_html_report`:** Added agent capability for generating self-contained, responsive HTML documentation, test reports, and visual specifications directly from Copilot conversations.\n- **Automated HTML Sanitization:** Integrated automated tag closing, structural syntax validation, and layout wrapping with built-in dark/light design system typography.\n- **Inline Diagram Support:** Automatic Mermaid.js and table rendering without requiring external server dependencies.\n- **Context Budget Protection:** Tuned internal prompt token thresholds "
+      "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/Slipstream.v15.zip.cbpk",
+      "notes": "# Slipstream \u2014 release notes\n\n## v15\n\n- **Works with Copilot's redesigned page.** In December 2026 Microsoft moved the chat from `/chat` to `/home` and changed the message box and the model picker. Slipstream finds them again, and still works where a tenant is on the old page.\n- **Masked unless the folder is marked as not customer data.** Everything sent to a cloud AI is masked, unless the folder it comes from has been marked as not customer data (the AI menu in the title bar, \"Mark a folder as not customer data\u2026\"). \"Unmasked\" is no longer a setting of your own, and an earlier choice of it now sends masked. The mark is kept in your own settings; nothing is written in the folder, and a file opened from somewhere else is masked again.\n- **A pasted screenshot is read here, not sent.** While the mask applies, a screenshot you paste stays on this PC: it is read here and its text goes to Copilot in its place, masked like anything you type. The banner over the message box says so. In a folder marked as not customer data the picture goes as it is.\n- **Names nobody listed are masked where they are found.** A person, company or place told by the words around it (\"Prepared by\", \"Dr.\", \"Ltd\") is masked in what is sent, by rule. The local model is no longer asked.\n- **A tag's instrument letters are kept after a hyphen too.** `FIC-101` and `FIC_101` keep `FIC`, as `FIC101` always did, when three or more digits follow. With fewer (`PCI-3`) the letters are masked like any other short abbreviation.\n- **Each send says which mask sent it.** Every tool carries the copy of the mask it was built with. The record of a send now holds the date of that copy's rules, and a PC's policy, or a customer folder's, can ask for a current one (`mask_rules_min`): a tool with an older mask then sends nothing to a cloud AI and says to update.\n- **Axiom is retired.** It is no longer an AI choice in the title bar, and the launcher removes it. Work that needs a model goes to the local model, Copilot or Claude.\n\n## v14\n\nFixes and internal cleanup.\n\n## v13\n\n- **Masked, unmasked or off.** The AI pill chooses whether Copilot gets masked text, the real text or nothing at all; with the mask on, the chat still shows real names.\n- **Searches UTF-16 FHX exports.** A DeltaV export was read as binary, so search said \"no matches\". Exports over 32 MB are searched line by line (an 852 MB export in about 30 seconds).\n- **Copilot finishes the job.** A search result cut to fit ends with the call for the next rows, and an answer that says it is unfinished is sent back once to carry on.\n- **Runs from the command line.** `Slipstream.exe --help` lists its commands, and a command runs without opening the window, with output that can be piped. Started with no arguments, or with a file, it opens the window as before.\n- **AI starts off, in four modes.** The AI button in the title bar now chooses Off, Local AI only, Cloud AI masked or Cloud AI unmasked, and every tool starts with AI off. Off and Local AI only stop anything being sent to a cloud AI. Where a tool has no AI feature, the button is greyed out.\n- **The data mask.** With Cloud AI masked, customer names, sites, people, computer names, addresses and other free text are replaced with stand-ins before anything leaves this PC, and put back in the answer, so files keep their structure and the tool still shows real names. **Mask Center**, opened from the AI menu, shows and edits what is masked.\n- **AI-usage record.** \"Show the AI-usage record\u2026\" in the AI menu saves what this PC's log shows was sent to which cloud AI, masked or not. It replaces the Non-AI Compliance Certificate, which claimed more than the log can show.\n- **Local AI on the new local model.** Local AI only asks Qwen3.5-4B (LocalModel v6), which answers faster and passed more of the suite's AI jobs than the model before it.\n\n## v12 (2026-10-19)\n\n- **AI choice in the title bar.** A button beside the light/dark switch shows which AI the suite is using and switches it between Ax"
     },
     "SyncadeRecipe": {
       "kind": "zip",
@@ -900,12 +920,12 @@
     "LocalModel": {
       "kind": "zip",
       "file": "LocalModel.zip",
-      "sha256": "5d9f472a7133910b8cdd78e68f8f03d12aec31a8707ebce8144f2f7d59da9546",
+      "sha256": "44159bc8edd25b9dc22306dbb0a541b268dd72f3910a68f401d95fbbdf87d8f6",
       "enc": "cbpk1",
       "components": [
         {
           "id": "app",
-          "sha256": "25128f17ce1e9dfa131d1cd97f79d6288d733f01996c7833aa65f392f8ee3601",
+          "sha256": "d93cf18aa8243817e33fe8369ad5933fce40266245049e15f17dbdbed00f1f96",
           "enc": "cbpk1",
           "include": [
             "LocalModel.exe",
@@ -916,8 +936,8 @@
             "_internal/LocalModel.cp313-win_amd64.pyd",
             "_internal/icon_gen.cp313-win_amd64.pyd"
           ],
-          "bytes": 25036903,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/LocalModel.app.25128f17ce1e.zip.cbpk"
+          "bytes": 51573091,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/LocalModel.app.d93cf18aa824.zip.cbpk"
         },
         {
           "id": "model",
@@ -944,16 +964,16 @@
         },
         {
           "id": "deps",
-          "sha256": "9d7d846a43dd33c536557404edb2dca468ba9a5799b0a78f8ed7cbf916a7768c",
+          "sha256": "d433f362124c5ac4dd2be4b1ecbcc24cc47667b312d38c4d550e9be4cc860cce",
           "enc": "cbpk1",
           "include": [
             "**"
           ],
-          "bytes": 52935040,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/LocalModel.deps.9d7d846a43dd.zip.cbpk"
+          "bytes": 58828928,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/LocalModel.deps.d433f362124c.zip.cbpk"
         }
       ],
-      "notes": "# v7\n\n- **Stop says what happened.** `LocalModel stop` now reports either \"Local model service stopped.\" or \"No running local model service found.\"\n- **The window's log view reads the right log**, and the help text now matches how the service really runs (a separate llama-server process on port 8080, with the port overridable by an environment variable).\n\n# v6\n\nA smaller, faster model, and it now runs whole on a 4 GB graphics card.\n\n- **New model: Qwen3.5-4B.** It replaces Qwen2.5-Coder-7B. It is smaller (2.7 GB against 3.6 GB) and, on a 4 GB RTX 2050, answers at about 28 tokens a second where the old model managed 3-5. It was chosen by a test of four models on DeltaV Live questions. The suite's AI jobs were then run on both models with real project files (two inputs per job): the new model passed 19 where the old one passed 11, and timed out once where the old one timed out 18 times.\n- **The whole model goes on the graphics card when it fits.** Before, a 4 GB card got 16 layers and the rest ran on the processor, which was the slow part. When the model does not fit, llama.cpp now decides how much goes on the card.\n- **No hidden thinking.** The new model can think before it answers; the server turns that off, so tools get the answer straight away and JSON answers keep their shape.\n- **Less memory.** The server kept up to 8 GB of old prompts in memory; it now keeps at most 512 MB.\n- **A slow graphics-card check no longer puts the model on the processor.** If the check took more than 2 seconds, the server started with no layers on the card for the rest of the session.\n- **The shipped model is chosen by name.** With more than one model in the models folder, the server used the first alphabetically.\n\n# v5\n\n- **Axiom as an AI provider.** Wherever this tool offers AI help, Axiom can now answer instead of Copilot or Claude, and the No-AI Lock keeps it there.\n- **AI choice in the title bar.** A button beside the light/dark switch shows which AI the suite is using and switches it between Axiom, Copilot, Claude and a local model. It can also turn on the Customer No-AI Lock, which keeps every CornerStone tool on Axiom: local and deterministic, with nothing sent to the cloud.\n\n# v4\n\nTaskbar identity, and a steadier status check.\n\n- **Its own icon on the taskbar.** The tool now gives Windows its own identity and puts its icon on the window itself, so it groups and shows under its own icon on the taskbar instead of a generic one.\n- **The server status check is more patient.** The shared check that asks whether the local model server is listening now waits up to half a second instead of 80 ms, so a busy but running server is less likely to show as stopped.\n- **Shared AI layer knows about Axiom.** The suite's AI provider list gains Axiom, and Claude now runs on your Claude Code login instead of an API key. The local model itself is unchanged.\n\n# v3\n\n- **A window colour of its own.** Every tool in the suite now has its own colour, where nine of them used to share one navy. The title bar is a deeper shade of it.\n- **Light and dark both read.** Text on a coloured button picks dark or white ink to suit the colour, and the window's own colours follow the light/dark switch instead of keeping the mode it opened in.\n- **A light mode that reads.** The window was drawn in fixed dark colours, so light mode had dark brown cards; it now uses the suite's colours.\n\n# v2\n- Fix package extraction decompression error by storing uncompressed GGUF model weights.\n- Accelerate installation streaming by eliminating zlib decompression overhead on large model files.\n- Standalone llama-server process orchestration and UI health monitoring.\n\n# v1\n- Initial release of LocalModel offline AI inference service."
+      "notes": "# v8\n\n- **Masked unless the folder is marked as not customer data.** Everything a tool sends to a cloud AI is masked, unless the folder it comes from has been marked as not customer data (the AI menu in the title bar, \"Mark a folder as not customer data\u2026\"). \"Unmasked\" is no longer a setting of your own, and an earlier choice of it now sends masked. The mark is kept in your own settings; nothing is written in the folder, and a file opened from somewhere else is masked again. Nothing is masked on its way to the model on this PC: it leaves nothing.\n- **Names nobody listed are masked where they are found.** A person, company or place told by the words around it (\"Prepared by\", \"Dr.\", \"Ltd\") is masked in what is sent, by rule. The local model is no longer asked to find names, so the mask no longer waits for it.\n- **Each send says which mask sent it.** Every tool carries the copy of the mask it was built with. The record of a send now holds the date of that copy's rules, and a PC's policy, or a customer folder's, can ask for a current one (`mask_rules_min`): a tool with an older mask then sends nothing to a cloud AI and says to update.\n- **Axiom is retired.** It is no longer an AI choice in the title bar, and the launcher removes it. Work that needs a model goes to the local model, Copilot or Claude.\n\n# v7\n\n- **Stop says what happened.** `LocalModel stop` now reports either \"Local model service stopped.\" or \"No running local model service found.\"\n- **The window's log view reads the right log**, and the help text now matches how the service really runs (a separate llama-server process on port 8080, with the port overridable by an environment variable).\n\n# v6\n\nA smaller, faster model, and it now runs whole on a 4 GB graphics card.\n\n- **New model: Qwen3.5-4B.** It replaces Qwen2.5-Coder-7B. It is smaller (2.7 GB against 3.6 GB) and, on a 4 GB RTX 2050, answers at about 28 tokens a second where the old model managed 3-5. It was chosen by a test of four models on DeltaV Live questions. The suite's AI jobs were then run on both models with real project files (two inputs per job): the new model passed 19 where the old one passed 11, and timed out once where the old one timed out 18 times.\n- **The whole model goes on the graphics card when it fits.** Before, a 4 GB card got 16 layers and the rest ran on the processor, which was the slow part. When the model does not fit, llama.cpp now decides how much goes on the card.\n- **No hidden thinking.** The new model can think before it answers; the server turns that off, so tools get the answer straight away and JSON answers keep their shape.\n- **Less memory.** The server kept up to 8 GB of old prompts in memory; it now keeps at most 512 MB.\n- **A slow graphics-card check no longer puts the model on the processor.** If the check took more than 2 seconds, the server started with no layers on the card for the rest of the session.\n- **The shipped model is chosen by name.** With more than one model in the models folder, the server used the first alphabetically.\n\n# v5\n\n- **Axiom as an AI provider.** Wherever this tool offers AI help, Axiom can now answer instead of Copilot or Claude, and the No-AI Lock keeps it there.\n- **AI choice in the title bar.** A button beside the light/dark switch shows which AI the suite is using and switches it between Axiom, Copilot, Claude and a local model. It can also turn on the Customer No-AI Lock, which keeps every CornerStone tool on Axiom: local and deterministic, with nothing sent to the cloud.\n\n# v4\n\nTaskbar identity, and a steadier status check.\n\n- **Its own icon on the taskbar.** The tool now gives Windows its own identity and puts its icon on the window itself, so it groups and shows under its own icon on the taskbar instead of a generic one.\n- **The server status check is more patient.** The shared check that asks whether the local model server is listening now waits up to half a second instead of 80 ms, so a busy but running server is less likely to show as sto"
     },
     "TestPilot": {
       "kind": "zip",
@@ -1022,10 +1042,10 @@
     "DataMask": {
       "kind": "zip",
       "file": "DataMask.zip",
-      "sha256": "16c24ab0f21b812e6bc20f9627213263f105381cb0da1d3283c1bea571680543",
+      "sha256": "a386f1a817a24db311abfa0f5a95d1157937a1f5ce717460d8080887d3cca0a5",
       "enc": "cbpk1",
-      "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/DataMask.v5.zip.cbpk",
-      "notes": "# DataMask \u2014 release notes\n\n## v5\n\n- **Four pages.** Status (the mode in force, what leaves this PC under it, the latest sends), Mask files (one file, or a folder or zip), Activity (every send to a cloud AI) and Settings (names to always mask, stand-ins, rules and locks). There is no customer to pick: every rule and every listed name applies to every file.\n- **A file of any size.** FHX, PROVOX exports (PDX), CSV, XML, JSON and plain text are masked from the file without being read into memory, on as many cores as there is memory for. A 1 GB system export takes about three minutes and under 1 GB of memory with six worker processes (about 300 MB with none). Before, a file over 256 MB was refused.\n- **Masked unless the folder is marked as not customer data.** Everything sent to a cloud AI is masked, unless the folder it comes from has been marked as not customer data (Settings, Rules and locks, \"Mark a folder as not customer data\u2026\", or the AI menu in any tool's title bar). \"Unmasked\" is no longer a setting of your own, and an earlier choice of it now sends masked. The mark is kept in your own settings; nothing is written in the folder, and a file opened from somewhere else is masked again.\n- **A picture is not sent to an AI; what it says is.** While the mask applies, a screenshot or other picture stays on this PC: it is read here and its text is sent in its place, masked like anything you type. The Logos page is gone, because nothing needs a list of logos any more. A picture you mask here, to share yourself, still comes out as a picture, and the preview and the report now say to look at it before sharing.\n- **Names nobody listed are masked where they are found.** A person, company or place told by the words around it (\"Prepared by\", \"Dr.\", \"Ltd\") is masked in what is sent, by rule. The local model is no longer asked. The \"Find unlisted names with the local model\" setting is gone.\n- **A tag's instrument letters are kept after a hyphen too.** `FIC-101` and `FIC_101` keep `FIC`, as `FIC101` always did, when three or more digits follow. With fewer (`PCI-3`) the letters are masked like any other short abbreviation. The choice between the Standard and Strict profile is gone: there is one way of masking, and the page says so if a policy sets Strict.\n- **One set of stand-ins.** A second \"customer\" some PCs showed (\"Customer restricted engagement\", written by an older No-AI lock) is folded into the usual set when Mask Center opens. Nothing in it is lost.\n- **Fixes.** \"Edit\u2026\" and \"Remove\" in the list of names work. A preview and an export use the way of masking that is in force, where they always used Standard. A user folder or computer name met earlier as an ordinary word no longer makes the mask refuse the file.\n- **The real names back in an answer.** Mask files has a third page, \"An AI's answer\": paste an answer that came from outside these tools (a masked file given to a chat in a browser) and read it with the real names. It happens on this PC only. Inside the suite's tools an answer was always turned back for you.\n- **Marked folders are listed.** Settings, Rules and locks, lists every folder you have marked as not customer data with the day you marked it, and takes a mark away. Marking and unmarking are written to the log the AI-usage record is made from, and that record lists the marks in force.\n- **Each send says which mask sent it.** Every tool carries the copy of the mask it was built with. The record of a send now holds the date of that copy's rules, and a PC's policy, or a customer folder's, can ask for a current one (`mask_rules_min`): a tool with an older mask then sends nothing to a cloud AI and says to update.\n\n## v4\n\n- **Ordinary words by evidence.** The mask keeps a word only when a table of 650,000 words shows it is ordinary. The table is built from public sources: a dictionary, the vocabulary of software, and how a word is capitalised in print. It replaces the word list kept by hand, so new kinds of text need nothing add"
+      "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/DataMask.v6.zip.cbpk",
+      "notes": "# DataMask \u2014 release notes\n\n## v6\n\n- **One list of names for everyone.** \"Share these names\u2026\" on Settings, Names to always mask writes every name listed on this PC to one protected file (names only, no stand-ins). A PC whose policy names that file reads it whenever the launcher or Mask Center opens, and every tool on that PC then masks those names. Nobody has to type them in, and a name added to the list reaches everyone when the file is written again.\n- **Names from the company list are marked.** They show as \"company list\" beside their kind, with a line saying where the list is and when it was last read. They are changed by whoever keeps the list; a name you listed yourself stays yours. If the file cannot be reached, the names of the last read stay.\n- **Setting it up.** The command for a PC's policy is put on the clipboard when the list is written (`Install-MaskPolicy.ps1 -NamesFrom \u2026 -NamesKey \u2026`, from an elevated PowerShell). Writing the list again keeps the same key.\n\n## v5\n\n- **Four pages.** Status (the mode in force, what leaves this PC under it, the latest sends), Mask files (one file, or a folder or zip), Activity (every send to a cloud AI) and Settings (names to always mask, stand-ins, rules and locks). There is no customer to pick: every rule and every listed name applies to every file.\n- **A file of any size.** FHX, PROVOX exports (PDX), CSV, XML, JSON and plain text are masked from the file without being read into memory, on as many cores as there is memory for. A 1 GB system export takes about three minutes and under 1 GB of memory with six worker processes (about 300 MB with none). Before, a file over 256 MB was refused.\n- **Masked unless the folder is marked as not customer data.** Everything sent to a cloud AI is masked, unless the folder it comes from has been marked as not customer data (Settings, Rules and locks, \"Mark a folder as not customer data\u2026\", or the AI menu in any tool's title bar). \"Unmasked\" is no longer a setting of your own, and an earlier choice of it now sends masked. The mark is kept in your own settings; nothing is written in the folder, and a file opened from somewhere else is masked again.\n- **A picture is not sent to an AI; what it says is.** While the mask applies, a screenshot or other picture stays on this PC: it is read here and its text is sent in its place, masked like anything you type. The Logos page is gone, because nothing needs a list of logos any more. A picture you mask here, to share yourself, still comes out as a picture, and the preview and the report now say to look at it before sharing.\n- **Names nobody listed are masked where they are found.** A person, company or place told by the words around it (\"Prepared by\", \"Dr.\", \"Ltd\") is masked in what is sent, by rule. The local model is no longer asked. The \"Find unlisted names with the local model\" setting is gone.\n- **A tag's instrument letters are kept after a hyphen too.** `FIC-101` and `FIC_101` keep `FIC`, as `FIC101` always did, when three or more digits follow. With fewer (`PCI-3`) the letters are masked like any other short abbreviation. The choice between the Standard and Strict profile is gone: there is one way of masking, and the page says so if a policy sets Strict.\n- **One set of stand-ins.** A second \"customer\" some PCs showed (\"Customer restricted engagement\", written by an older No-AI lock) is folded into the usual set when Mask Center opens. Nothing in it is lost.\n- **Fixes.** \"Edit\u2026\" and \"Remove\" in the list of names work. A preview and an export use the way of masking that is in force, where they always used Standard. A user folder or computer name met earlier as an ordinary word no longer makes the mask refuse the file.\n- **The real names back in an answer.** Mask files has a third page, \"An AI's answer\": paste an answer that came from outside these tools (a masked file given to a chat in a browser) and read it with the real names. It happens on this PC only. Inside the suite's tools an answer was always"
     },
     "FollowSuit": {
       "kind": "zip",
