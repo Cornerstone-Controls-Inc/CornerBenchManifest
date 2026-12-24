@@ -39,7 +39,7 @@
     "DemoCraft": "6",
     "CornerCast": "14",
     "MP4Transcribe": "9",
-    "SkillExplorer": "26",
+    "SkillExplorer": "27",
     "Slipstream": "16",
     "LocalModel": "9",
     "DataMask": "7",
@@ -580,12 +580,12 @@
     "SkillExplorer": {
       "kind": "zip",
       "file": "SkillExplorer.zip",
-      "sha256": "f291cd191bf2ef3caa9b773b27cc28330a179b505be4c7fd4783089f5387b2c4",
+      "sha256": "7755db0a92766fb52204c40953059af063ea561a8843df7400141c22bd95b40a",
       "enc": "cbpk1",
       "components": [
         {
           "id": "app",
-          "sha256": "daa452b4c49f71c484d6e7a52b1e64c90065ab81a9929a662731d9f8e4c4395e",
+          "sha256": "14fe1369b3d8c60c8e1812939c7b4cfc7971c10d0605d3ae5ac0bbc3a4c7a849",
           "enc": "cbpk1",
           "include": [
             "SkillExplorer.exe",
@@ -597,18 +597,28 @@
             "_internal/catalog.cp313-win_amd64.pyd",
             "_internal/installer.cp313-win_amd64.pyd"
           ],
-          "bytes": 52088421,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.app.daa452b4c49f.zip.cbpk"
+          "bytes": 52109078,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.app.14fe1369b3d8.zip.cbpk"
         },
         {
           "id": "skills",
-          "sha256": "0ad203db614f1d702edf032988ed84537c2c4ba2984cc03c3d65db26dd1af448",
+          "sha256": "8e09c8a7bd83c5e69fc17abd21ecdf15b9f0535c1be2416308c3d1cdbaaf00b0",
           "enc": "cbpk1",
           "include": [
             "_internal/skills/**"
           ],
-          "bytes": 22619547,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.skills.0ad203db614f.zip.cbpk"
+          "bytes": 22619263,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.skills.8e09c8a7bd83.zip.cbpk"
+        },
+        {
+          "id": "srv-guard",
+          "sha256": "56a793973437e9ecd0bfc641b8603ece464f5eda4caf21cad1a001bb9036735f",
+          "enc": "cbpk1",
+          "include": [
+            "_internal/servers/customer-guard/**"
+          ],
+          "bytes": 9219481,
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.srv-guard.56a793973437.zip.cbpk"
         },
         {
           "id": "srv-sms",
@@ -722,16 +732,16 @@
         },
         {
           "id": "deps",
-          "sha256": "e8828b0e34574c5f39f1ceef0ae730d050e40e2990f2119a784baf5f39f34cd1",
+          "sha256": "a460b0019340a90f58bf9cef2fae06e6d12cdd4dc719d9587dd9d615caac6cb9",
           "enc": "cbpk1",
           "include": [
             "**"
           ],
           "bytes": 74679672,
-          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.deps.e8828b0e3457.zip.cbpk"
+          "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SkillExplorer.deps.a460b0019340.zip.cbpk"
         }
       ],
-      "notes": "## v26\n\n- **The connectors carry the mask's rules of 24 Dec 2026.** Every connector is rebuilt. In what a connector hands Claude Code, a company told by its ending (\"Summit Sterling Ltd.\") is masked as its name alone, so the bare name further on gets the same stand-in, and a number that follows \"Project\", \"Job\" or \"PO\" (\"Project NF-2201\") is masked where it used to read as an instrument tag.\n- **Reconnect after updating.** A connector already installed keeps running its old copy until it is installed again from the list and Claude Code is reconnected. A PC whose policy asks for the newest rules (`mask_rules_min`) needs the new copy.\n\n## v25\n\n- **Enigma connector.** New in the list: it puts a question to Enigma, Emerson's documentation assistant, and returns the answer with the documents it cites. Questions go out through the data mask with a standing instruction to keep customer, site and person names out. It uses your own Emerson sign-in, or Emerson's API with a subscription key where one is configured.\n- **Smaller updates.** The Enigma and QbDVision connectors are each their own piece of the download, like the others, so a change to one no longer re-sends the rest.\n\n## v24\n\n- **The connectors carry the current data mask.** Every connector (FHX, graphics, Logix, OPC UA, remote, SMS, Syncade, Apprentice, Chronicle, QbDVision) is rebuilt with the mask as it is now. What a connector hands Claude Code is masked unless the folder it comes from is marked as not customer data (\"Unmasked\" is no longer a setting of your own), and a person, company or place told by the words around it is masked without being listed.\n- **A picture a connector returns is not sent; what it says is.** While the mask applies, a picture (a rendered display, a screenshot of a remote desktop) stays on this PC. It is read here and its text goes to Claude Code in its place, masked. Under \"shape only\" and \"outline only\" a picture is not sent at all, as before.\n- **QbDVision connector.** New in the list: it reads a QbDVision project's processes, unit operations, parameters, materials, quality attributes, batches and samples, and can add or edit records, with your own QbDVision API key or sign-in. It was written earlier and had not been built into a release until now.\n- **Each send says which mask sent it.** The record of what a connector handed over now holds the date of its mask's rules, and a PC's policy, or a customer folder's, can ask for a current one (`mask_rules_min`): a connector with an older mask then hands over nothing and says to update.\n\n## v23\n\n- **Text line lengths read correctly.** On about one text or data link in five, v21's graphics server reported MaxCharactersPerLine 256 or 512 too high (80 read as 336). It now reports the value WorkSpace shows. Setting that property no longer clears the byte next to it, and a caption changed on such a text is laid out with the real limit. Nothing else changes from v21.\n\n## v21\n\n- **The graphics server runs the suite's new graphics engine.** The GRF server now reads and renames Operate pictures inside itself, on the engine the rest of the suite uses, instead of starting a separate engine program. Its tools, report columns and rename preview work as before.\n- **Values read as iFIX gives them.** A tag's source names the tag its connection holds, not leftover text. Pictures are named after their file, and about 85 objects the old engine lost are now read.\n- **Renames do exactly what the preview listed.** An apply writes the edits its preview showed, and nothing else. With expressions turned off, an expression and the tag references stored behind it are both left alone; the old engine skipped the text but still changed some of those references.\n- **Faster on large pictures.** Indexing 289 pictures from one plant takes 5.9 s, against 7.7 s before.\n\n## v20\n\n- **Remove from the Skills tab.** \"Remove installed...\" deletes the installed copy of a skill and \"Remove backup...\" deletes one of its backups (you pick which w"
+      "notes": "## v27\n\n- **Customer-data guard for Claude Code.** New on the Servers tab, with one Install button. Claude Code reads files itself and the data mask does not stand in that path; the guard does. Claude Code asks it before every tool call, and it refuses one that would show customer data to the model: a file in a customer's folder or zone, a control-system export, a file that mentions a customer. No Python is needed.\n- **It comes with no customer's name in it.** It knows your customers from the data mask's own list on this PC (Mask Center, Settings, Names to always mask, and the company's list when the PC has one). A name listed there is one the guard knows at the next tool call, so nobody types a customer in twice.\n- **A guard already put there as a script** shows as \"Installed as a script (needs Python)\". Reinstall replaces it with the built one and keeps your settings for it (customer zones).\n- **If its program goes missing**, Claude Code refuses every tool call: a guard that cannot start must not let everything through. The row then reads \"Binary missing\", and Reinstall or Remove repairs it. Remove always takes the guard out of Claude Code's settings before it deletes anything.\n- **Fewer refusals of files that name nobody.** A customer's short code (three or four letters) counts in text only. The guard had refused pictures, because that few letters turn up by chance in a picture's bytes.\n\n## v26\n\n- **The connectors carry the mask's rules of 24 Dec 2026.** Every connector is rebuilt. In what a connector hands Claude Code, a company told by its ending (\"Summit Sterling Ltd.\") is masked as its name alone, so the bare name further on gets the same stand-in, and a number that follows \"Project\", \"Job\" or \"PO\" (\"Project NF-2201\") is masked where it used to read as an instrument tag.\n- **Reconnect after updating.** A connector already installed keeps running its old copy until it is installed again from the list and Claude Code is reconnected. A PC whose policy asks for the newest rules (`mask_rules_min`) needs the new copy.\n\n## v25\n\n- **Enigma connector.** New in the list: it puts a question to Enigma, Emerson's documentation assistant, and returns the answer with the documents it cites. Questions go out through the data mask with a standing instruction to keep customer, site and person names out. It uses your own Emerson sign-in, or Emerson's API with a subscription key where one is configured.\n- **Smaller updates.** The Enigma and QbDVision connectors are each their own piece of the download, like the others, so a change to one no longer re-sends the rest.\n\n## v24\n\n- **The connectors carry the current data mask.** Every connector (FHX, graphics, Logix, OPC UA, remote, SMS, Syncade, Apprentice, Chronicle, QbDVision) is rebuilt with the mask as it is now. What a connector hands Claude Code is masked unless the folder it comes from is marked as not customer data (\"Unmasked\" is no longer a setting of your own), and a person, company or place told by the words around it is masked without being listed.\n- **A picture a connector returns is not sent; what it says is.** While the mask applies, a picture (a rendered display, a screenshot of a remote desktop) stays on this PC. It is read here and its text goes to Claude Code in its place, masked. Under \"shape only\" and \"outline only\" a picture is not sent at all, as before.\n- **QbDVision connector.** New in the list: it reads a QbDVision project's processes, unit operations, parameters, materials, quality attributes, batches and samples, and can add or edit records, with your own QbDVision API key or sign-in. It was written earlier and had not been built into a release until now.\n- **Each send says which mask sent it.** The record of what a connector handed over now holds the date of its mask's rules, and a PC's policy, or a customer folder's, can ask for a current one (`mask_rules_min`): a connector with an older mask then hands over nothing and says to update.\n\n## v23\n\n- **Text line lengt"
     },
     "DVEmu": {
       "kind": "zip",
