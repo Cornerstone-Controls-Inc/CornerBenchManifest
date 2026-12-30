@@ -50,14 +50,12 @@
     "SuperComms": "13",
     "RestTool": "1",
     "InstrumentLab": "8",
-    "SyncadeRecipe": "13",
-    "SyncadePackage": "7",
-    "SyncadeOrders": "9",
-    "BIExpert": "24"
+    "SyncadeStudio": "1"
   },
   "retired": [
     "ABB Migration",
     "Axiom",
+    "BIExpert",
     "CEMatrix",
     "CornerCode",
     "DVNormalizer",
@@ -80,6 +78,9 @@
     "OperateTools",
     "PVXMigration",
     "PunchList",
+    "SyncadeOrders",
+    "SyncadePackage",
+    "SyncadeRecipe",
     "VMTools",
     "WebFHX"
   ],
@@ -1104,6 +1105,14 @@
       "enc": "cbpk1",
       "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/AlarmDB.v1.zip.cbpk",
       "notes": "# AlarmDB \u2014 release notes\n\n## v1\n\nThe first release: ISA-18.2 alarm rationalization for DeltaV, from the configured alarms\nto approved changes ready to import.\n\n- **One master alarm database from DeltaV FHX exports.** Every configured alarm with\n  its priority, enable, limit, hysteresis, delays and Alarm Help, and what each module\n  takes from its class. Refresh from FHX takes newer exports and keeps the\n  rationalization.\n- **The site's priority matrix** (severity \u00d7 time to respond), coloured by priority.\n  Approval is refused while the shipped example is in use.\n- **A rationalization record for every alarm:** cause, consequence, corrective action,\n  severity and time to respond, with the priority the matrix gives shown as you answer.\n  Save and next (Ctrl+Enter) works down the list. Approvals are named and timestamped;\n  an edit after approval clears it.\n- **The window says what to do next.** With no database open it shows how to start and\n  the steps of the work; once one is open, a bar says what most needs doing next, with a\n  button that goes there. The counts beside the file name open what they count.\n- **The alarm list reads at a glance:** Priority shows the change the rationalization\n  makes (ADVISORY \u2192 WARNING), Enabled has its own column and statuses are coloured.\n- **Tracks the changes into DeltaV:** which approved changes are not loaded yet, and\n  which alarms were changed in DeltaV after approval, from newer exports.\n- **Alarm performance from Event Chronicle history** against the ISA-18.2 targets:\n  rates, floods, the most frequent, chattering and stale alarms. Double-click an alarm\n  to open it.\n- **Documents:** the workshop workbook (rationalize in Excel and read it back), the\n  Alarm Response Manual, the rationalization report, and an archive workbook with the\n  whole database for the site to keep: removed alarms, the full audit trail, every FHX\n  read, the matrix and a field dictionary.\n- **Alarm Help:** the site's named sets read from a system export; time to respond,\n  consequence and classification mapped to the site's codes and written with the Alarm\n  Help text, following the site's box labels.\n- **Write-back of approved changes** as an FHX change package and Bulk Edit files per\n  module class, with the changes listed in words first. The FHX is read back, and\n  checked offline against every form a real DeltaV import has refused and against the\n  plant's alarm priority table; a package that fails is not written. Edited modules are\n  stamped with the time they were written, so DeltaV does not skip them. AlarmDB never\n  imports into DeltaV itself.\n- **A tamper-evident audit trail:** every change records who, when, old and new; the\n  trail is chained and the file sealed on every save, and a file changed outside AlarmDB\n  is flagged when it is opened. The rationalization report prints the last entry so the\n  history can be checked later (AlarmDB verify). Tamper evidence, not an electronic\n  signature.\n- **What every field means:** DATABASE_FORMAT.md beside the tool, and the archive\n  workbook's Field dictionary sheet.\n- **The same alarms as DVFHX:** DVFHX's Alarm report reads alarms through AlarmDB's\n  reader, so the two agree."
+    },
+    "SyncadeStudio": {
+      "kind": "zip",
+      "file": "SyncadeStudio.zip",
+      "sha256": "7b2d6ce5f14f485dd6f8d69dec7174ffa25734c1dd730a948012556371cb2d7a",
+      "enc": "cbpk1",
+      "url": "https://github.com/Cornerstone-Controls-Inc/CornerBenchManifest/releases/download/tools/SyncadeStudio.v1.zip.cbpk",
+      "notes": "# SyncadeStudio release notes\n\n## Version 1\n\n- The Syncade tools in one window: Recipes (SyncadeRecipe), Business Integrator (BIExpert),\n  Packages (SyncadePackage), Orders and equipment (SyncadeOrders). Each works as it did.\n- New page, Behaviors: open a folder of .wib and .bfm files, edit a script or its version,\n  author, description and usage, or find and replace across many files with every line shown\n  first. Edited files are saved as copies in another folder with an Excel record of the changes;\n  the originals are never changed. \"Find uses\" shows what calls a behavior.\n- Pages keep what they have open when you change between them.\n- Closing asks first when recipe edits or Business Integrator changes are not saved.\n- The three command lines work behind a word: `SyncadeStudio recipes`, `packages`, `orders`.\n- It replaces the four programs. The launcher removes them from its list; the files already on a\n  PC stay until you delete them there. The Web Edition (`BIExpert.aspx`) keeps its name and is\n  still saved from the Business Integrator page.\n- New in Business Integrator: Where Used (stage 8). Scan a Syncade system's folders, and its\n  databases if you want, to see every place each behavior, function module, stylesheet and\n  execution group is used, with an Excel reference workbook and whether it can be retired.\n- Business Integrator no longer carries a SQL login. It uses your Windows login, or a user and\n  password you type on its Database stage (not saved)."
     }
   },
   "launcher_download": {

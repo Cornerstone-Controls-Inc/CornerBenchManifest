@@ -599,55 +599,17 @@
   ],
   "Syncade": [
     {
-      "name": "SyncadeRecipe",
+      "name": "SyncadeStudio",
       "tags": [
         "decode",
         "verify"
       ],
       "system": "Syncade",
-      "version": "13",
-      "desc": "Read, compare and edit Syncade recipe libraries (.rax, .rxf) offline: see each recipe as a drawing and in plain language, trace where parameter values come from, generate design specifications, and check the interface to DeltaV.",
-      "path": "Tools\\Syncade\\SyncadeRecipe\\SyncadeRecipe.exe",
-      "help_file": "Tools\\Syncade\\SyncadeRecipe\\SyncadeRecipe_help.txt",
-      "icon": "Tools\\Syncade\\SyncadeRecipe\\SyncadeRecipe.ico"
-    },
-    {
-      "name": "SyncadePackage",
-      "tags": [
-        "verify",
-        "decode"
-      ],
-      "system": "Syncade",
-      "version": "7",
-      "desc": "Review a Syncade deployment package before it goes in: list every file with its version, check scripts and SQL against 22 rules, and compare two drops. Read-only.",
-      "path": "Tools\\Syncade\\SyncadePackage\\SyncadePackage.exe",
-      "help_file": "Tools\\Syncade\\SyncadePackage\\SyncadePackage_help.txt",
-      "icon": "Tools\\Syncade\\SyncadePackage\\SyncadePackage.ico"
-    },
-    {
-      "name": "SyncadeOrders",
-      "tags": [
-        "verify"
-      ],
-      "system": "Syncade",
-      "version": "9",
-      "desc": "Check Syncade order bills (BOP, BOM, BOE and more) and equipment exports for problems before an operator hits them, and generate equipment design specifications. Exports to Excel.",
-      "path": "Tools\\Syncade\\SyncadeOrders\\SyncadeOrders.exe",
-      "help_file": "Tools\\Syncade\\SyncadeOrders\\SyncadeOrders_help.txt",
-      "icon": "Tools\\Syncade\\SyncadeOrders\\SyncadeOrders.ico"
-    },
-    {
-      "name": "BIExpert",
-      "tags": [
-        "verify",
-        "decode"
-      ],
-      "system": "Syncade",
-      "version": "24",
-      "desc": "Business Integrator Studio & Control Cockpit: visually trace and inspect DynamicWS pipelines, test XSLT transformations offline, diagnose and repair queue message payloads, and validate integration configs.",
-      "path": "Tools\\Syncade\\BIExpert\\BIExpert.exe",
-      "help_file": "Tools\\Syncade\\BIExpert\\BIExpert_help.txt",
-      "icon": "Tools\\Syncade\\BIExpert\\BIExpert.ico"
+      "version": "1",
+      "desc": "The Syncade tools in one window: read, compare and edit recipe libraries, trace and test Business Integrator configurations, find where behaviors and stylesheets are used, edit behavior files one or many at once, review deployment packages, and check order bills and equipment.",
+      "path": "Tools\\Syncade\\SyncadeStudio\\SyncadeStudio.exe",
+      "help_file": "Tools\\Syncade\\SyncadeStudio\\SyncadeStudio_help.txt",
+      "icon": "Tools\\Syncade\\SyncadeStudio\\SyncadeStudio.ico"
     }
   ]
 }
